@@ -13,6 +13,7 @@ node $B $U --script tools/qa/vocab.mjs            # Estudiar > Vocabulario por c
 node $B $U --script tools/qa/verbs.mjs            # irregulares y phrasal verbs: grupos, descripción y ejemplo
 node $B $U --script tools/qa/reports.mjs          # reporte de errores: botones, badge, lista y exportación
 node $B $U --script tools/qa/writing.mjs          # corrector de Writing con Groq simulado
+node $B $U --script tools/qa/inshort.mjs          # bloque "In short" en cada tema de gramática (19)
 ```
 
 Ojo: un error al cargar la página (p. ej. usar un `const` antes de

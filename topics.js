@@ -17,6 +17,16 @@ const TOPICS = [
     title: "Relative clauses",
     html: `
       <p class="hint">📎 <b>Work class (Learnlight, "Working with relative clauses")</b> covers sections 1–4. Sections 5–8 are the extra points that B2 First expects.</p>
+
+      <div class="inshort">
+        <h3>In short</h3>
+        <p><b>who / which / that</b> = "que, quien, el cual": they join two sentences about the same person or thing.</p>
+        <ol>
+          <li><b>who</b> for people, <b>which</b> for things, <b>that</b> for both (only without commas).</li>
+          <li><b>With commas</b> = extra information: never <i>that</i>, and you can't leave the pronoun out. <b>Without commas</b> = it says <i>which one</i>: you can drop the pronoun if a subject follows (<i>the server (that) we bought</i>).</li>
+          <li>⚠️ "lo que": about the <b>whole previous sentence</b> → <b>, which</b> (<i>He passed, which surprised everyone</i>); meaning "la cosa que" → <b>what</b> (<i>What I need is time</i>).</li>
+        </ol>
+      </div>
       <p>A <b>relative clause</b> joins two ideas in one sentence. The sentence then has a <b>main clause</b> + a <b>relative clause</b>, linked by a relative pronoun or adverb that points back to a noun:</p>
       <p><i>I have a colleague. She has a PhD in physics.</i> → <i>I have a colleague <b>who has a PhD in physics</b>.</i></p>
       <p>⚠️ Once you join them, <b>don't repeat the subject</b>: ✗ <i>I have a colleague who <b>she</b> has a PhD…</i> — <i>who</i> is already the subject.</p>
@@ -102,6 +112,16 @@ const TOPICS = [
     emoji: "⏳",
     title: "Present perfect vs past simple",
     html: `
+
+      <div class="inshort">
+        <h3>In short</h3>
+        <p>It isn't "he hecho" vs "hice" like in Spanish: in English <b>the time</b> decides.</p>
+        <ol>
+          <li><b>Finished time</b> (<i>yesterday, last week, in 2020, ago</i>) → <b>past simple</b>: <i>I fixed it yesterday.</i></li>
+          <li><b>Time not finished, result now, or experience</b> (<i>ever, never, just, already, yet, this week</i>) → <b>present perfect</b>: <i>I've already fixed it.</i></li>
+          <li>⚠️ "Llevo tres años aquí" → <i>I've been here <b>for</b> three years / <b>since</b> 2023</i> (✗ <i>I am here since</i>).</li>
+        </ol>
+      </div>
       <p>Both tenses talk about the past. The difference is <b>whether the time is finished or still connected to now</b> — not how long ago it happened.</p>
 
       <h3>1. Past simple — finished time</h3>
@@ -152,6 +172,16 @@ const TOPICS = [
     emoji: "🔀",
     title: "Verb patterns: -ing vs to + infinitive",
     html: `
+
+      <div class="inshort">
+        <h3>In short</h3>
+        <p>When two verbs go together, <b>the first verb decides</b> the form of the second: <b>-ing</b> or <b>to</b> + verb.</p>
+        <ol>
+          <li><b>-ing</b> after <i>enjoy, avoid, finish, mind, suggest, recommend</i> ⚠️ (<i>I recommend <b>using</b></i>). <b>to</b> after <i>want, decide, hope, plan, manage, refuse</i>.</li>
+          <li>Some change meaning: <i>stop, remember, forget, try</i>. <i>I stopped <b>smoking</b></i> (lo dejé) ≠ <i>I stopped <b>to smoke</b></i> (paré para fumar).</li>
+          <li>After a <b>preposition</b> → always <b>-ing</b> (<i>interested in learning</i>). "Quiero que revises" → <i>I want <b>you to check</b></i> (✗ <i>want that you</i>).</li>
+        </ol>
+      </div>
       <p>Spanish uses the infinitive after almost every verb (<i>recomiendo <b>hacer</b>, sugiero <b>ir</b>, evito <b>comer</b></i>). English doesn't: <b>each verb demands its own pattern</b>, and translation won't tell you which one.</p>
 
       <h3>1. Verb + -ing</h3>
@@ -198,6 +228,16 @@ const TOPICS = [
     emoji: "🧩",
     title: "Word formation (Part 3)",
     html: `
+
+      <div class="inshort">
+        <h3>In short</h3>
+        <p>Part 3 gives you a root word, and you change it so it fits the gap.</p>
+        <ol>
+          <li>First decide <b>what the gap needs</b>: noun (after <i>a / the</i> / an adjective), adjective (before a noun or after <i>be</i>), adverb (with a verb).</li>
+          <li>Then choose the ending: nouns <i>-tion, -ment, -ance, -ity, -ness</i> · adjectives <i>-ful, -less, -ous, -able, -ive</i> · adverbs <i>-ly</i>.</li>
+          <li>Check the meaning: does it need to be <b>negative</b> (<i>un-, in-, im-, dis-</i>) or <b>plural</b>? And watch the spelling (<i>decide → decision</i>).</li>
+        </ol>
+      </div>
       <p><b>Use of English Part 3</b>: a text with 8 gaps, and a word in CAPITALS for each one. You must change its form (noun, adjective, adverb, negative…) to fit the gap. <b>The word almost always has to change</b> — if it fits unchanged, reread the sentence.</p>
       <p>Method: 1) what <b>class of word</b> does the gap need? (after <i>the/a/his</i> → noun; before a noun → adjective; modifying a verb or adjective → adverb) 2) <b>positive or negative</b> meaning? 3) <b>singular or plural</b>? 4) check the <b>spelling</b>.</p>
 
@@ -234,6 +274,16 @@ const TOPICS = [
     emoji: "🌀",
     title: "Unreal past: wish, if only, would rather, it's time",
     html: `
+
+      <div class="inshort">
+        <h3>In short</h3>
+        <p>For things that <b>aren't real</b> ("ojalá", "preferiría que", "ya es hora de que"), Spanish uses the subjunctive. English uses a <b>past tense</b>.</p>
+        <ol>
+          <li><b>wish / if only + past simple</b> = ojalá (now): <i>I wish I <b>had</b> more time.</i> <b>+ past perfect</b> = regret about the past: <i>I wish I <b>had studied</b>.</i></li>
+          <li><b>wish + would</b> = complaint about someone else: <i>I wish he <b>would answer</b> my emails.</i></li>
+          <li><b>would rather</b> + another person + past: <i>I'd rather you <b>didn't</b> call.</i> · <b>It's time</b> + past: <i>It's time we <b>left</b>.</i></li>
+        </ol>
+      </div>
       <p>In these structures a <b>past form doesn't mean past time</b> — it means <b>distance from reality</b> (something imagined, wanted or untrue). It's the same logic as the 2nd and 3rd conditionals, without <i>if</i>.</p>
 
       <h3>1. wish / if only + past simple — present situation you'd like to change</h3>
@@ -271,6 +321,16 @@ const TOPICS = [
     emoji: "🔮",
     title: "Conditionals (0, 1, 2, 3, mixed) + unless, in case, if vs because",
     html: `
+
+      <div class="inshort">
+        <h3>In short</h3>
+        <p>An <b>if</b> part and a result. The tenses depend on how real the situation is.</p>
+        <ol>
+          <li><b>Real future</b>: <i>if</i> + present, <b>will</b>. <b>Imaginary now</b>: <i>if</i> + past, <b>would</b>. <b>Imaginary past</b>: <i>if</i> + past perfect, <b>would have</b> + participle.</li>
+          <li>⚠️ Never <i>will / would</i> right after <i>if</i>: <i>If it <b>rains</b></i> (✗ <i>if it will rain</i>). <b>unless</b> = if not · <b>in case</b> = por si.</li>
+          <li>⚠️ <b>if</b> = si (condition) ≠ <b>because</b> = porque (cause). <i>If I have time, I'll help</i> ≠ <i>Because I have time, I'll help.</i></li>
+        </ol>
+      </div>
       <p>A conditional has two parts: the <b>condition</b> (<i>if</i> clause) and the <b>result</b>. The tense you choose shows <b>how real</b> the situation is — not only when it happens. The <i>if</i> clause can go first (then use a comma) or second (no comma).</p>
 
       <h3>1. The four basic types</h3>
@@ -335,6 +395,16 @@ const TOPICS = [
     emoji: "🔄",
     title: "Passive voice + causative (have/get something done)",
     html: `
+
+      <div class="inshort">
+        <h3>In short</h3>
+        <p>When the action matters more than who does it ("<b>se</b> construyó", "fue hecho").</p>
+        <ol>
+          <li>Form: <b>be</b> (in the right tense) + <b>past participle</b>: <i>is made, was made, has been made, will be made</i>.</li>
+          <li>Spanish "se" is often a passive: <i>Se construyó en 1990</i> → <i>It <b>was built</b> in 1990.</i> Add <i>by</i> only if who did it matters.</li>
+          <li><b>have / get something done</b> = someone else does it for you: <i>I <b>had</b> my laptop <b>repaired</b></i> (a technician did it, not me).</li>
+        </ol>
+      </div>
       <p>In a <b>passive</b> sentence the thing that <i>receives</i> the action becomes the subject: <i>Someone restarted the server</i> → <i><b>The server was restarted.</b></i></p>
 
       <h3>1. Form: be + past participle — in every tense</h3>
@@ -400,6 +470,16 @@ const TOPICS = [
     title: "Modals: obligation, permission, ability, advice, requests",
     html: `
       <p class="hint">📎 Matches the work class (Learnlight): modals for obligation, prohibition, permission, ability, advice, offers and requests, past modals.</p>
+
+      <div class="inshort">
+        <h3>In short</h3>
+        <p>Small verbs that go before another verb to add obligation, permission, ability or advice. The verb after them has <b>no <i>to</i></b> (✗ <i>must to</i>).</p>
+        <ol>
+          <li>Obligation: <b>must / have to</b>. ⚠️ <b>mustn't</b> = it's prohibited ≠ <b>don't have to</b> = it isn't necessary.</li>
+          <li>Permission: <b>can / may / be allowed to</b>. Ability: <b>can / could / be able to</b>.</li>
+          <li>Advice: <b>should / ought to / had better</b>. Criticism of the past: <b>should have</b> + participle. Requests: <i>Could you…? Would you mind <b>+ -ing</b>?</i></li>
+        </ol>
+      </div>
       <p><b>Modal verbs</b> (can, could, may, must, should, will, would, shall, might) are followed by the <b>bare infinitive</b> — no <i>to</i>, no <i>-s</i>, no <i>do</i> in questions.</p>
       <p>✗ <i>You must <b>to</b> sign</i> · ✗ <i>She can<b>s</b></i> · ✗ <i><b>Do</b> I must…?</i> → ✓ <i>You must sign · She can · Must I…?</i></p>
       <p><i>Have to, need to, be able to, be allowed to</i> are <b>not</b> true modals: they change form (<i>has to, had to, will be able to</i>) and use <i>do</i> in questions (<i>Do I have to…?</i>). That's why they're used for the tenses that modals don't have.</p>
@@ -457,6 +537,16 @@ const TOPICS = [
     title: "Modals of deduction: must, might, can't (have)",
     html: `
       <p class="hint">📎 Matches the work class (Learnlight): modals for deduction and supposition (present and past), modals for prediction.</p>
+
+      <div class="inshort">
+        <h3>In short</h3>
+        <p>How sure you are about something you didn't see: "<b>debe de</b>", "<b>puede que</b>", "<b>no puede ser</b>".</p>
+        <ol>
+          <li><b>must</b> = I'm sure it's true · <b>can't</b> = I'm sure it isn't true · <b>might / may / could</b> = maybe.</li>
+          <li>About the past: modal + <b>have</b> + participle: <i>He <b>must have left</b> already.</i></li>
+          <li>⚠️ The opposite of <i>must</i> here is <b>can't</b>, not <i>mustn't</i>. "Estará en casa" (a guess) → <i>He <b>must be</b> at home.</i></li>
+        </ol>
+      </div>
       <p>We use modals to say <b>how sure we are</b> about something we don't know for certain, based on evidence.</p>
 
       <h3>1. The certainty scale</h3>
@@ -510,6 +600,16 @@ const TOPICS = [
     title: "Comparison: comparatives, superlatives, as…as",
     html: `
       <p class="hint">📎 Academy class (2026-10-07): comparisons. Also in the work class (Learnlight: comparatives, superlatives, comparative/superlative adverbs).</p>
+
+      <div class="inshort">
+        <h3>In short</h3>
+        <p>Comparing two things (<b>-er / more</b>), all of them (<b>-est / most</b>) or saying they're equal (<b>as…as</b>).</p>
+        <ol>
+          <li>Short adjectives: <i>bigger, the biggest</i>. Long adjectives: <i>more expensive, the most expensive</i>. Irregular: <i>good → better → best</i>. ✗ <i>more nice</i>.</li>
+          <li>⚠️ Equal: <b>as</b> + adjective + <b>as</b> (<i>as fast as</i>, ✗ <i>as fast than</i>). Negative: <i>not as fast as</i>.</li>
+          <li>Big difference: <b>much / far / a lot</b> + comparative (<i>much faster</i>, ✗ <i>very faster</i>). <i>The more you practise, the better you get.</i></li>
+        </ol>
+      </div>
 
       <h3>1. Forming comparatives and superlatives</h3>
       <table>
@@ -571,6 +671,16 @@ const TOPICS = [
     html: `
       <p class="hint">📎 Academy class (week of 2026-10-05): linkers so, so + that, so + adjective, such + a/an + adjective + noun.</p>
 
+      <div class="inshort">
+        <h3>In short</h3>
+        <p><b>so</b> and <b>such</b> both mean "tan". <b>The noun decides</b>: noun → <i>such (a)</i>, no noun → <i>so</i>.</p>
+        <ol>
+          <li><i>The talk was <b>so</b> boring</i> · <i>It was <b>such a</b> boring talk.</i></li>
+          <li><b>so</b> = result (así que) · <b>so that</b> + can/could = purpose (para que).</li>
+          <li><b>so / such … that</b> = tan… que: <i>It was <b>so</b> late <b>that</b> we left.</i></li>
+        </ol>
+      </div>
+
       <h3>1. so = result (por eso / así que)</h3>
       <p><i>The server was down, <b>so</b> we worked offline.</i> — cause first, then <b>so</b> + result (usually after a comma).</p>
       <p>Compare with <b>because</b>, which introduces the <b>cause</b> (your diagnosed <i>if / because</i> confusion lives here too):<br>
@@ -614,6 +724,16 @@ const TOPICS = [
     title: "Phrasal verbs & collocations (take up, have a go, turn up…)",
     html: `
       <p class="hint">📎 Academy class (week of 2026-10-05): take up, have a go, turn up, get used to, take risks, take part in, keep a promise. Only some are phrasal verbs — the rest are <b>collocations</b> (fixed word partners). Both are tested in Part 1 and Part 2.</p>
+
+      <div class="inshort">
+        <h3>In short</h3>
+        <p><b>Phrasal verb</b> = verb + small word with a new meaning (<i>take up</i> = empezar un hobby). <b>Collocation</b> = words that usually go together (<i>take a risk</i>, <i>keep a promise</i>).</p>
+        <ol>
+          <li>You usually can't guess the meaning from the verb: learn them <b>as one unit</b>, with an example.</li>
+          <li>Object position: <i>turn up the music / turn the music up</i>, but a pronoun always goes in the middle: <i>turn <b>it</b> up</i> (✗ <i>turn up it</i>).</li>
+          <li>⚠️ <b>used to</b> + verb = past habit · <b>be / get used to</b> + <b>-ing</b> = estar / acostumbrarse a.</li>
+        </ol>
+      </div>
 
       <h3>1. Meanings</h3>
       <table>
@@ -668,6 +788,16 @@ const TOPICS = [
     html: `
       <p class="hint">📎 Academy class (week of 2026-10-05): "Are you getting + noun?" and <i>get used to</i>. <b>get</b> is the most frequent "multi-meaning" verb in spoken English — what follows it decides the meaning.</p>
 
+      <div class="inshort">
+        <h3>In short</h3>
+        <p><b>get</b> has many meanings: <b>what comes after it</b> decides which one.</p>
+        <ol>
+          <li><b>get + noun</b> = conseguir / recibir / comprar (<i>get a job, get an email</i>).</li>
+          <li><b>get + adjective</b> = ponerse / volverse (<i>get tired, get better</i>) · <b>get + place</b> = llegar (<i>get home, get to work</i>).</li>
+          <li>Also: <b>get something done</b> (someone does it for you), <b>get used to + -ing</b>, and phrasal verbs (<i>get on with, get over</i>…).</li>
+        </ol>
+      </div>
+
       <h3>1. The pattern decides the meaning</h3>
       <table>
         <thead><tr><th>get + …</th><th>Meaning</th><th>Examples</th></tr></thead>
@@ -717,6 +847,16 @@ const TOPICS = [
     title: "Nouns, quantifiers & articles",
     html: `
       <p class="hint">Learnlight (work class): countable and uncountable nouns, a few / a little, much / many, too much / too many, enough / plenty of, articles. Includes your diagnosed <b>plural agreement</b> error.</p>
+
+      <div class="inshort">
+        <h3>In short</h3>
+        <p>Some nouns are countable in Spanish but <b>uncountable in English</b>, and that changes everything around them.</p>
+        <ol>
+          <li>⚠️ <i>advice, information, news, equipment, feedback, software</i>: no <i>a</i> and no plural (<i>some advice</i>, ✗ <i>an advice</i>).</li>
+          <li>⚠️ Number + <b>plural</b>: <i>two servers, three years</i>. But before a noun, no <i>-s</i>: <i>a three-<b>year</b> contract</i>.</li>
+          <li><b>many / few</b> + countable, <b>much / little</b> + uncountable. Speaking in general → no article (<i>Computers are useful</i>); <b>the</b> = a specific one.</li>
+        </ol>
+      </div>
 
       <h3>1. Uncountable nouns that are countable in Spanish ⚠️</h3>
       <p>No <i>a/an</i>, no plural, singular verb:</p>
@@ -783,6 +923,16 @@ const TOPICS = [
     title: "Reported speech, say/tell, reporting verbs & indirect questions",
     html: `
       <p class="hint">Learnlight (work class): reported speech, verbs of communication say and tell, reporting verbs, indirect questions. Plan week 8. Includes your diagnosed <b>recommend + -ing</b> error. Very frequent in Part 4.</p>
+
+      <div class="inshort">
+        <h3>In short</h3>
+        <p>To repeat what someone said, go <b>one step back in time</b> (when the reporting verb is past).</p>
+        <ol>
+          <li>⚠️ <b>say</b> something · <b>tell</b> someone: <i>She said (that)…</i> / <i>She told <b>me</b> (that)…</i> (✗ <i>said me</i>).</li>
+          <li>⚠️ Reported questions use <b>statement order</b>: <i>He asked where the room <b>was</b></i> (✗ <i>where was the room</i>). Yes/no questions → <b>if / whether</b>.</li>
+          <li>Each reporting verb has its own pattern: <i>suggest / recommend <b>+ -ing</b></i> ⚠️, <i>advise / tell someone <b>to</b></i>, <i>deny <b>+ -ing</b></i>.</li>
+        </ol>
+      </div>
 
       <h3>1. say vs tell ⚠️</h3>
       <table>
@@ -863,6 +1013,16 @@ const TOPICS = [
     html: `
       <p class="hint">Learnlight (work class): used to, used to vs would, past continuous, past perfect simple and continuous. Plan week 3. These are the tenses for telling stories — Writing (story, email), Speaking and Part 2 texts.</p>
 
+      <div class="inshort">
+        <h3>In short</h3>
+        <p>To tell a story: <b>main events</b>, <b>background</b>, and <b>what had happened before</b>.</p>
+        <ol>
+          <li><b>Past simple</b> = the events · <b>past continuous</b> = an action in progress (<i>I <b>was working</b> when it crashed</i>) · <b>past perfect</b> = earlier (<i>it <b>had</b> already <b>crashed</b></i>).</li>
+          <li>⚠️ The Spanish imperfect ("trabajaba") isn't always the past continuous. A habit → <b>used to / would</b>.</li>
+          <li><b>used to</b> = past habits <b>and states</b> · <b>would</b> = only repeated <b>actions</b> (✗ <i>I would have a car</i>).</li>
+        </ol>
+      </div>
+
       <h3>1. The four narrative tenses on one timeline</h3>
       <table>
         <thead><tr><th>Tense</th><th>Use</th><th>Example</th></tr></thead>
@@ -915,6 +1075,16 @@ const TOPICS = [
     title: "Futures: will, going to, present continuous, future continuous & perfect",
     html: `
       <p class="hint">Learnlight (work class): will vs going to (plans, spontaneous decisions, predictions), present continuous for arrangements, future continuous, future perfect simple and continuous. Spanish often uses the present for the future (<i>mañana te llamo</i>); English almost never does — that is the main source of errors.</p>
+
+      <div class="inshort">
+        <h3>In short</h3>
+        <p>The choice depends on <b>when you decided</b> and <b>how sure you are</b>.</p>
+        <ol>
+          <li><b>will</b> = decided now / prediction / promise · <b>going to</b> = plan already decided · <b>present continuous</b> = fixed arrangement (<i>I'm meeting Ana at 5</i>).</li>
+          <li>⚠️ After <i>when, as soon as, until, before</i> → <b>present</b>, not will: <i>When I <b>finish</b>, I'll call you.</i></li>
+          <li><b>will be + -ing</b> = in progress at a future moment · <b>will have</b> + participle = finished before then (<i>by Friday</i>).</li>
+        </ol>
+      </div>
 
       <h3>1. Choosing a future form</h3>
       <table>
@@ -984,6 +1154,16 @@ const TOPICS = [
     html: `
       <p class="hint">Part 2 (open cloze) tests the small words: <i>although, despite, whereas, so, as, in case</i>. Part 4 loves turning one into another (<i>although → despite</i>). In the Writing, the <b>Organisation</b> scale is largely about linkers used correctly — not about using many. See also So / such (<i>so, so that</i>) and Conditionals (<i>unless, in case</i>).</p>
 
+      <div class="inshort">
+        <h3>In short</h3>
+        <p>Words that join ideas. The key is <b>what comes after them</b>: a full sentence, or a noun / -ing.</p>
+        <ol>
+          <li>Contrast: <b>although</b> + sentence · <b>despite / in spite of</b> + noun or -ing (✗ <i>despite of</i>) · <b>However,</b> at the start of a new sentence.</li>
+          <li>Purpose: <b>to / in order to</b> + verb · <b>so that</b> + subject + can. <b>in case</b> = por si.</li>
+          <li>Reason: <b>because</b> + sentence · <b>because of / due to</b> + noun.</li>
+        </ol>
+      </div>
+
       <h3>1. The key: what comes after the linker?</h3>
       <p>Most errors are not about meaning but about <b>grammar</b>: some linkers take a <b>clause</b> (subject + verb), others a <b>noun or -ing</b>, others start a <b>new sentence</b>.</p>
       <table>
@@ -1047,6 +1227,16 @@ const TOPICS = [
     title: "Dependent prepositions & prepositional phrases",
     html: `
       <p class="hint">Part 1 (multiple-choice cloze) and Part 2 (open cloze) test these all the time, and Spanish gives the wrong preposition in many of them (<i>depender <b>de</b></i> → <i>depend <b>on</b></i>). There is no rule that predicts them: learn each word <b>with</b> its preposition, as one unit. Remember: after any preposition, the verb goes in <b>-ing</b> (see Verb patterns).</p>
+
+      <div class="inshort">
+        <h3>In short</h3>
+        <p>There's <b>no rule</b>: learn each word <b>together with</b> its preposition, as one unit.</p>
+        <ol>
+          <li>⚠️ Spanish often gives the wrong one: <i>depend <b>on</b>, interested <b>in</b>, married <b>to</b>, consist <b>of</b></i>. Sometimes there's none: <i>discuss the plan, attend a meeting</i>.</li>
+          <li>After any preposition → <b>-ing</b>: <i>I'm interested in <b>learning</b>.</i></li>
+          <li><b>at</b> = a point (<i>at 5, at the airport</i>) · <b>on</b> = days and surfaces (<i>on Monday</i>) · <b>in</b> = months, years, inside (<i>in May, in the room</i>).</li>
+        </ol>
+      </div>
 
       <h3>1. Adjective + preposition</h3>
       <table>
@@ -1134,36 +1324,83 @@ const TOPICS = [
     emoji: "🤷",
     title: "No point, no use, pointless, useless & worth",
     html: `
-      <p class="hint">📎 Academy class (week of 2026-11-23): pointless, useless, no point, worth. Fixed expressions to say that an action makes sense (or doesn't). They are very common in Part 4, because they can replace each other in the same sentence.</p>
+      <p class="hint">📎 Academy class (week of 2026-11-23): pointless, useless, no point, worth. Fixed expressions to say that an action makes sense (or doesn't). Very common in Part 4, because they can replace each other in the same sentence.</p>
 
-      <h3>1. The expressions</h3>
+      <h3>Step 1. There are only two ideas</h3>
+      <table>
+        <thead><tr><th>Idea (en español)</th><th>English</th></tr></thead>
+        <tbody>
+          <tr><td>❌ <b>"No tiene sentido / no sirve de nada</b> hacer X"</td><td><i>no point, no use, pointless, useless</i></td></tr>
+          <tr><td>✅ <b>"Vale la pena</b> hacer X"</td><td><i>worth</i></td></tr>
+        </tbody>
+      </table>
+      <p>That's all the meaning there is. The expressions in the first row are almost synonyms, and the exam asks you to swap one for another.</p>
+
+      <h3>Step 2. The negative idea: no tiene sentido / no sirve de nada</h3>
+      <p>One Spanish sentence, four ways to say it in English:</p>
+      <p><i>No tiene sentido llamarle: está de vacaciones.</i></p>
+      <ol>
+        <li><i>There's <b>no point</b> call<b>ing</b> him.</i></li>
+        <li><i>It's <b>no use</b> call<b>ing</b> him.</i></li>
+        <li><i>It's <b>pointless</b> call<b>ing</b> him.</i> / <i>It's pointless <b>to call</b> him.</i></li>
+        <li><i>It's <b>useless</b> call<b>ing</b> him.</i> / <i>It's useless <b>to call</b> him.</i></li>
+      </ol>
+      <p><b>The only thing to notice is the verb after them:</b></p>
+      <ul>
+        <li>After <b>no point</b> and <b>no use</b> → always <b>-ing</b>.</li>
+        <li>After <b>pointless</b> and <b>useless</b> → <b>-ing</b> or <b>to</b> + verb.</li>
+      </ul>
+      <p>So if you <b>always use -ing</b>, you're never wrong. That's the safe rule for the exam.</p>
+      <p><b>Why -ing?</b> You already know it from Prepositions: <i>I'm interested <b>in learning</b></i>. <i>There's no point <b>in</b> calling</i> is the same structure. The <i>in</i> is often dropped, but the -ing stays.</p>
+      <p>⚠️ Spanish trap: "no tiene sentido <b>llamar</b>" has an infinitive, so your brain wants ✗ <i>no point to call</i>. In English: <b>-ing</b>.</p>
+      <p>Also: <i>It's a <b>waste of time</b> asking him</i> (es perder el tiempo preguntarle) works the same way: -ing.</p>
+
+      <h3>Step 3. The positive idea: vale la pena = worth</h3>
+      <p>Start from the basic meaning of <b>worth</b>: "que vale", with a value.</p>
+      <p><i>This laptop <b>is worth</b> 500 euros.</i> → Este portátil <b>vale</b> 500 euros.</p>
+      <p>Now apply it to an action:</p>
+      <ul>
+        <li><i>This film <b>is worth</b> watch<b>ing</b>.</i> → Esta película <b>vale la pena</b> verla.</li>
+        <li><i>It<b>'s worth</b> check<b>ing</b> the logs first.</i> → <b>Vale la pena</b> revisar los logs primero.</li>
+      </ul>
+      <p>When the action is already clear, replace it with <b>it</b>:</p>
+      <p><i>Was the course expensive? — Yes, but it <b>was worth it</b>.</i> → Sí, pero <b>valió la pena</b>.</p>
+      <p><b>Three rules for worth:</b></p>
+      <ol>
+        <li>It always goes with <b>be</b>: <i>it <b>is</b> worth, it <b>was</b> worth</i>. ✗ <i>It worths</i>: worth is <b>not a verb</b>. Negative: <i>It <b>isn't</b> worth</i> (✗ <i>It doesn't worth</i>).</li>
+        <li>A verb after it is always <b>-ing</b>: <i>worth watching</i> (✗ <i>worth to watch</i>).</li>
+        <li>"Vale la pena" = <b>it's worth it</b> (✗ <i>it's worth the pain</i>, a word-for-word translation).</li>
+      </ol>
+      <p>⚠️ <b>The part that confuses most people:</b> in <i>The film is worth <b>watching</b></i>, the film <i>receives</i> the action (somebody watches it). So why not ✗ <i>worth being watched</i>? Because English doesn't use the passive after worth. <b>Spanish does the same</b>: you say "la película vale la pena <b>verla</b>", not "vale la pena <b>ser vista</b>". Use the Spanish logic.</p>
+
+      <h3>Summary in three lines</h3>
+      <ol>
+        <li><b>No tiene sentido</b> → <i>There's no point / It's no use</i> + <b>-ing</b>.</li>
+        <li><b>Vale la pena</b> → <i>It's worth</i> + <b>-ing</b>, or <b>it's worth it</b>.</li>
+        <li>After all of them, <b>-ing always works</b>.</li>
+      </ol>
+
+      <h3>Extra details (once the above is clear)</h3>
+      <ul>
+        <li><b>worth</b> vs <b>worthwhile</b>: <i>worthwhile</i> is a normal adjective. It can go before a noun (<i>a <b>worthwhile</b> project</i>; ✗ <i>a worth project</i>) and can take <i>to</i> (<i>It's worthwhile to check</i>).</li>
+        <li><b>no use</b>, not ✗ <i>not use</i>: here <i>use</i> is a noun, pronounced /juːs/ (with an "s" sound, not /juːz/). <i>It's no good calling him</i> means the same.</li>
+        <li><b>useless</b> also describes things and people: <i>This tool is <b>useless</b></i> · <i>I'm <b>useless at</b> drawing</i> (informal: very bad at). <b>pointless</b> describes actions or situations with no purpose: <i>a <b>pointless</b> meeting</i>.</li>
+        <li><i>What's the point <b>of</b> writing tests nobody runs?</i> — the question form, also with -ing.</li>
+      </ul>
+
+      <h3>Reference table</h3>
       <table>
         <thead><tr><th>Expression</th><th>Followed by</th><th>Example</th></tr></thead>
         <tbody>
-          <tr><td><b>There's no point (in)</b></td><td><b>-ing</b></td><td><i>There's no point (in) restarting the server: the problem is in the database.</i></td></tr>
-          <tr><td><b>What's the point of</b></td><td><b>-ing</b></td><td><i>What's the point of writing tests that nobody runs?</i></td></tr>
-          <tr><td><b>It's no use / It's no good</b></td><td><b>-ing</b></td><td><i>It's no use calling him: he's on holiday.</i></td></tr>
-          <tr><td><b>It's a waste of time / money</b></td><td><b>-ing</b> (also <i>to</i>)</td><td><i>It's a waste of time asking him: he never answers emails.</i></td></tr>
-          <tr><td><b>It's pointless</b></td><td><b>to</b>-infinitive or -ing</td><td><i>It's pointless to argue / arguing with the client.</i></td></tr>
-          <tr><td><b>It's useless</b></td><td><b>to</b>-infinitive or -ing</td><td><i>It's useless to try to fix it remotely.</i></td></tr>
-          <tr><td><b>be (well) worth</b></td><td><b>-ing</b></td><td><i>It's worth checking the logs first.</i> · <i>This book is well worth reading.</i></td></tr>
-          <tr><td><b>be worth</b></td><td>a noun / <i>it</i></td><td><i>The course was worth the money.</i> · <i>Was it worth it?</i> · <i>The company is worth $2 billion.</i></td></tr>
+          <tr><td><b>There's no point (in)</b></td><td>-ing</td><td><i>There's no point (in) restarting the server.</i></td></tr>
+          <tr><td><b>What's the point of</b></td><td>-ing</td><td><i>What's the point of writing tests nobody runs?</i></td></tr>
+          <tr><td><b>It's no use / no good</b></td><td>-ing</td><td><i>It's no use calling him.</i></td></tr>
+          <tr><td><b>It's a waste of time / money</b></td><td>-ing (also <i>to</i>)</td><td><i>It's a waste of time asking him.</i></td></tr>
+          <tr><td><b>It's pointless / useless</b></td><td>-ing or <i>to</i></td><td><i>It's pointless to argue / arguing.</i></td></tr>
+          <tr><td><b>be (well) worth</b></td><td>-ing</td><td><i>This book is well worth reading.</i></td></tr>
+          <tr><td><b>be worth</b></td><td>a noun / <i>it</i></td><td><i>The course was worth the money / worth it.</i></td></tr>
         </tbody>
       </table>
-      <p>Mnemonic: after the <b>nouns</b> (<i>point, use, good</i>) and after <b>worth</b> → <b>-ing</b>, because they work like prepositions. After the <b>adjectives</b> <i>pointless / useless</i> → both forms are possible.</p>
-
-      <h3>2. Spanish-speaker traps ⚠️</h3>
-      <ul>
-        <li>"No tiene sentido <b>reiniciar</b>" → ✅ <i>There's no point <b>(in) restarting</b></i> (✗ <i>no point to restart</i>).</li>
-        <li>✅ <i>It's no use <b>calling</b></i> (✗ <i>It's no use to call</i>). It's <b>no use</b>, not ✗ <i>not use</i>: <i>use</i> is a noun here, pronounced /juːs/ (with an "s" sound, not /juːz/).</li>
-        <li><b>worth is not a verb</b>: "vale la pena" → ✅ <i>It's <b>worth</b> it</i> (✗ <i>It worths it</i>, ✗ <i>It's worth the pain</i>). It always goes with <b>be</b>.</li>
-        <li>Passive meaning, active form: <i>The book deserves to be read</i> → ✅ <i>The book is <b>worth reading</b></i> (✗ <i>worth to read</i>, ✗ <i>worth being read</i>). The subject (the book) is what receives the action, but the form is always -ing.</li>
-        <li><b>worth</b> vs <b>worthwhile</b>: <i>worthwhile</i> is a normal adjective and can go before a noun (<i>a <b>worthwhile</b> project</i>) or take <i>to</i> (<i>It's worthwhile to check</i>). ✗ <i>a worth project</i>.</li>
-        <li>Negative: <i>It <b>isn't</b> worth upgrading now</i> (✗ <i>It doesn't worth</i>).</li>
-      </ul>
-
-      <h3>3. useless / pointless with things and people</h3>
-      <p><i>useless</i> also describes things or people that don't work or don't help: <i>This tool is <b>useless</b>.</i> · <i>I'm <b>useless at</b> drawing.</i> (informal: very bad at). <i>pointless</i> describes actions or situations without a purpose: <i>a <b>pointless</b> meeting</i>.</p>
 
       <h3>Useful in Part 4 transformations</h3>
       <p><i>It isn't worth repairing the old laptop. (POINT)</i> → There <b>is no point (in) repairing</b> the old laptop.</p>
