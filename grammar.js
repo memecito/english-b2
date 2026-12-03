@@ -767,5 +767,32 @@ const GRAMMAR = {
       { id: "pp41", text: "The meeting is ___ Monday morning at ten.", answers: ["on"] },
       { id: "pp42", text: "I'm interested ___ learning Kubernetes. (preposición + -ing)", answers: ["in"] }
     ]
+  },
+  "no-point-worth": {
+    title: "No point, no use, pointless, useless & worth",
+    emoji: "🤷",
+    topicId: "no-point-worth",
+    items: [
+      { id: "wp1", text: "There's no ___ in restarting the server: the problem is in the database. (no tiene sentido)", answers: ["point"] },
+      { id: "wp2", text: "There's no point in ___ (wait) for the patch. It won't be ready today.", answers: ["waiting"] },
+      { id: "wp3", text: "It's no ___ calling him — he's on holiday until Monday.", answers: ["use", "good"] },
+      { id: "wp4", text: "It's no use ___ (complain) to the vendor. They never change anything.", answers: ["complaining"] },
+      { id: "wp5", text: "What's the point ___ writing tests that nobody runs?", answers: ["of"] },
+      { id: "wp6", text: "This book about distributed systems is really worth ___ (read).", answers: ["reading"] },
+      { id: "wp7", text: "It's worth ___ (check) the logs before you open a ticket.", answers: ["checking"] },
+      { id: "wp8", text: "The course was expensive, but it was definitely ___ it. (valió la pena)", answers: ["worth"] },
+      { id: "wp9", text: "Was the certification worth ___ money?", answers: ["the"] },
+      { id: "wp10", text: "The old printer isn't worth ___ (repair). (⚠️ significado pasivo)", answers: ["repairing"] },
+      { id: "wp11", text: "It ___ worth upgrading the cluster now — wait for the next release. (negativo)", answers: ["isn't", "is not"] },
+      { id: "wp12", text: "It's pointless ___ argue with the client about the deadline.", answers: ["to"] },
+      { id: "wp13", text: "It's ___ to try to fix it remotely: someone has to go to the data centre. (inútil — adjetivo)", answers: ["useless", "pointless"] },
+      { id: "wp14", text: "It's a waste of time ___ (ask) him — he never answers emails.", answers: ["asking", "to ask"] },
+      { id: "wp15", text: "Visiting the space museum is well worth the ___. (el esfuerzo)", answers: ["effort", "trip"] },
+      { id: "wp16", text: "Contributing to open source is a really ___ experience. (que vale la pena — delante del sustantivo)", answers: ["worthwhile"] },
+      { id: "wp17", text: "Part 4 — It isn't worth repairing the printer. (POINT) → There ___ the printer.", answers: ["is no point repairing", "is no point in repairing", "'s no point repairing", "'s no point in repairing"] },
+      { id: "wp18", text: "Part 4 — Arguing with the vendor won't help. (USE) → It ___ with the vendor.", answers: ["is no use arguing", "'s no use arguing"] },
+      { id: "wp19", text: "Part 4 — I don't think this documentary deserves to be watched. (WORTH) → I don't think this documentary ___.", answers: ["is worth watching"] },
+      { id: "wp20", text: "Part 4 — There's no point in asking him for help. (WASTE) → It's ___ him for help.", answers: ["a waste of time asking", "a waste of time to ask"] }
+    ]
   }
 };

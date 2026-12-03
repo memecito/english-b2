@@ -30,3 +30,8 @@ Thumbs.db
 # Las escribe Claude desde cualquier sesión (regla en ~/.claude/CLAUDE.md).
 # Pueden contener fragmentos de mensajes de trabajo: se quedan en disco.
 corrections/
+
+# --- Informes de la clase de inglés del trabajo (Learnlight) ---------------
+# Llevan nombre real, tutor y contexto de trabajo. GitHub Pages es PÚBLICO
+# aunque el repo sea privado: nunca subirlos.
+reportes/

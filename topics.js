@@ -1130,6 +1130,49 @@ const TOPICS = [
     `
   },
   {
+    id: "no-point-worth",
+    emoji: "🤷",
+    title: "No point, no use, pointless, useless & worth",
+    html: `
+      <p class="hint">📎 Academy class (week of 2026-11-23): pointless, useless, no point, worth. Fixed expressions to say that an action makes sense (or doesn't). They are very common in Part 4, because they can replace each other in the same sentence.</p>
+
+      <h3>1. The expressions</h3>
+      <table>
+        <thead><tr><th>Expression</th><th>Followed by</th><th>Example</th></tr></thead>
+        <tbody>
+          <tr><td><b>There's no point (in)</b></td><td><b>-ing</b></td><td><i>There's no point (in) restarting the server: the problem is in the database.</i></td></tr>
+          <tr><td><b>What's the point of</b></td><td><b>-ing</b></td><td><i>What's the point of writing tests that nobody runs?</i></td></tr>
+          <tr><td><b>It's no use / It's no good</b></td><td><b>-ing</b></td><td><i>It's no use calling him: he's on holiday.</i></td></tr>
+          <tr><td><b>It's a waste of time / money</b></td><td><b>-ing</b> (also <i>to</i>)</td><td><i>It's a waste of time asking him: he never answers emails.</i></td></tr>
+          <tr><td><b>It's pointless</b></td><td><b>to</b>-infinitive or -ing</td><td><i>It's pointless to argue / arguing with the client.</i></td></tr>
+          <tr><td><b>It's useless</b></td><td><b>to</b>-infinitive or -ing</td><td><i>It's useless to try to fix it remotely.</i></td></tr>
+          <tr><td><b>be (well) worth</b></td><td><b>-ing</b></td><td><i>It's worth checking the logs first.</i> · <i>This book is well worth reading.</i></td></tr>
+          <tr><td><b>be worth</b></td><td>a noun / <i>it</i></td><td><i>The course was worth the money.</i> · <i>Was it worth it?</i> · <i>The company is worth $2 billion.</i></td></tr>
+        </tbody>
+      </table>
+      <p>Mnemonic: after the <b>nouns</b> (<i>point, use, good</i>) and after <b>worth</b> → <b>-ing</b>, because they work like prepositions. After the <b>adjectives</b> <i>pointless / useless</i> → both forms are possible.</p>
+
+      <h3>2. Spanish-speaker traps ⚠️</h3>
+      <ul>
+        <li>"No tiene sentido <b>reiniciar</b>" → ✅ <i>There's no point <b>(in) restarting</b></i> (✗ <i>no point to restart</i>).</li>
+        <li>✅ <i>It's no use <b>calling</b></i> (✗ <i>It's no use to call</i>). It's <b>no use</b>, not ✗ <i>not use</i>: <i>use</i> is a noun here, pronounced /juːs/ (with an "s" sound, not /juːz/).</li>
+        <li><b>worth is not a verb</b>: "vale la pena" → ✅ <i>It's <b>worth</b> it</i> (✗ <i>It worths it</i>, ✗ <i>It's worth the pain</i>). It always goes with <b>be</b>.</li>
+        <li>Passive meaning, active form: <i>The book deserves to be read</i> → ✅ <i>The book is <b>worth reading</b></i> (✗ <i>worth to read</i>, ✗ <i>worth being read</i>). The subject (the book) is what receives the action, but the form is always -ing.</li>
+        <li><b>worth</b> vs <b>worthwhile</b>: <i>worthwhile</i> is a normal adjective and can go before a noun (<i>a <b>worthwhile</b> project</i>) or take <i>to</i> (<i>It's worthwhile to check</i>). ✗ <i>a worth project</i>.</li>
+        <li>Negative: <i>It <b>isn't</b> worth upgrading now</i> (✗ <i>It doesn't worth</i>).</li>
+      </ul>
+
+      <h3>3. useless / pointless with things and people</h3>
+      <p><i>useless</i> also describes things or people that don't work or don't help: <i>This tool is <b>useless</b>.</i> · <i>I'm <b>useless at</b> drawing.</i> (informal: very bad at). <i>pointless</i> describes actions or situations without a purpose: <i>a <b>pointless</b> meeting</i>.</p>
+
+      <h3>Useful in Part 4 transformations</h3>
+      <p><i>It isn't worth repairing the old laptop. (POINT)</i> → There <b>is no point (in) repairing</b> the old laptop.</p>
+      <p><i>Calling support is useless. (USE)</i> → It <b>is no use calling</b> support.</p>
+      <p><i>I don't think the conference deserves a visit. (WORTH)</i> → I don't think the conference <b>is worth visiting</b>.</p>
+      <p><i>There's no point in asking him. (WASTE)</i> → It's <b>a waste of time asking</b> him.</p>
+    `
+  },
+  {
     id: "writing-overview",
     group: "writing",
     emoji: "✍️",
