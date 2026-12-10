@@ -267,6 +267,134 @@ const TOPICS = [
     `
   },
   {
+    id: "verb-lists",
+    emoji: "📋",
+    title: "Verb lists: which words take -ing and which take to",
+    html: `
+      <p class="hint">📎 Study list, created after the Part 4 exercise of 2026-12-10 (<i>denied deleted</i>, <i>understand very difficulty</i>). The <b>why</b> is in 🔀 Verb patterns; this topic is the <b>list to memorise</b>. Each sentence in the game is one verb, so the repetitions show you exactly which ones you forget.</p>
+
+      <div class="inshort"><h3>In short</h3>
+        <p>There is no rule that covers every verb: <b>you have to learn which list each word is in</b>. (Hay que aprenderse en qué lista está cada verbo.)</p>
+        <ol>
+          <li><b>-ing</b> list (<i>enjoy, avoid, deny, mind, suggest…</i>) and <b>to</b> list (<i>want, decide, hope, manage, refuse…</i>).</li>
+          <li><b>Verb + person + to</b>: <i>ask / tell / want <b>someone to</b> do</i>. Except <b>make</b> and <b>let</b>: no <i>to</i>.</li>
+          <li>After a <b>preposition</b> (<i>in, of, at, for, to</i> in <i>look forward to</i>) → always <b>-ing</b>.</li>
+        </ol>
+      </div>
+
+      <h3>How to study it</h3>
+      <ol>
+        <li>Learn <b>one list a day</b>. Don't try to learn them all at once.</li>
+        <li>Say each verb with a short example out loud: <i>enjoy working, deny breaking, hope to pass</i>. You remember the <b>sound of the pair</b>, not the rule.</li>
+        <li>Play this topic. The ones you fail come back in 🔁 Review.</li>
+      </ol>
+      <p>💡 <b>Clue for the to list:</b> many of these verbs look to the <b>future</b> (<i>hope, plan, promise, expect, decide</i>: the action hasn't happened yet). It doesn't work for every verb, but it helps.</p>
+
+      <h3>List 1. Verb + -ing</h3>
+      <table>
+        <thead><tr><th>Verb</th><th>En español</th><th>Example</th></tr></thead>
+        <tbody>
+          <tr><td><b>admit</b></td><td>admitir</td><td><i>He admitted breaking the build.</i></td></tr>
+          <tr><td><b>avoid</b></td><td>evitar</td><td><i>Avoid deploying on Fridays.</i></td></tr>
+          <tr><td><b>can't help</b></td><td>no poder evitar</td><td><i>I can't help checking my email.</i></td></tr>
+          <tr><td><b>can't stand</b></td><td>no soportar</td><td><i>I can't stand waiting.</i></td></tr>
+          <tr><td><b>carry on / keep</b></td><td>seguir</td><td><i>Carry on working.</i> · <i>It keeps crashing.</i></td></tr>
+          <tr><td><b>consider</b></td><td>plantearse</td><td><i>We're considering hiring someone.</i></td></tr>
+          <tr><td><b>delay / postpone / put off</b></td><td>retrasar, aplazar</td><td><i>They postponed launching the app.</i></td></tr>
+          <tr><td><b>deny</b> ⚠️</td><td>negar</td><td><i>The vendor denied losing our data.</i></td></tr>
+          <tr><td><b>dislike</b></td><td>no gustar</td><td><i>I dislike working late.</i></td></tr>
+          <tr><td><b>enjoy</b></td><td>disfrutar</td><td><i>I enjoy solving bugs.</i></td></tr>
+          <tr><td><b>feel like</b></td><td>apetecer</td><td><i>I don't feel like going out.</i></td></tr>
+          <tr><td><b>finish</b></td><td>terminar</td><td><i>Have you finished writing it?</i></td></tr>
+          <tr><td><b>give up</b></td><td>dejar de, rendirse</td><td><i>He gave up trying.</i></td></tr>
+          <tr><td><b>imagine</b></td><td>imaginar</td><td><i>Imagine living on Mars.</i></td></tr>
+          <tr><td><b>involve</b></td><td>implicar, conllevar</td><td><i>The job involves travelling.</i></td></tr>
+          <tr><td><b>(not) mind</b></td><td>(no) importar</td><td><i>Would you mind sharing your screen?</i></td></tr>
+          <tr><td><b>miss</b></td><td>echar de menos</td><td><i>I miss working with them.</i></td></tr>
+          <tr><td><b>practise</b></td><td>practicar</td><td><i>Practise speaking every day.</i></td></tr>
+          <tr><td><b>recommend / suggest</b> ⚠️</td><td>recomendar, sugerir</td><td><i>I recommend using a password manager.</i></td></tr>
+          <tr><td><b>risk</b></td><td>arriesgarse a</td><td><i>We can't risk deploying without a backup.</i></td></tr>
+          <tr><td><b>spend</b> (time)</td><td>pasar tiempo</td><td><i>I spent the morning fixing it.</i></td></tr>
+        </tbody>
+      </table>
+      <p>⚠️ Spanish trap: "recomiendo <b>usar</b>", "niega <b>haberlo</b> borrado". Spanish uses the infinitive; English uses <b>-ing</b>. ✗ <i>I recommend to use</i>, ✗ <i>he denied to delete</i>.</p>
+
+      <h3>List 2. Verb + to + verb</h3>
+      <table>
+        <thead><tr><th>Verb</th><th>En español</th><th>Example</th></tr></thead>
+        <tbody>
+          <tr><td><b>afford</b></td><td>permitirse</td><td><i>We can't afford to lose this client.</i></td></tr>
+          <tr><td><b>agree</b></td><td>acceder, aceptar</td><td><i>The client agreed to pay.</i></td></tr>
+          <tr><td><b>appear / seem</b></td><td>parecer</td><td><i>The system seems to be down.</i></td></tr>
+          <tr><td><b>arrange</b></td><td>quedar, organizar</td><td><i>We arranged to meet on Monday.</i></td></tr>
+          <tr><td><b>choose / decide</b></td><td>elegir, decidir</td><td><i>We decided to migrate.</i></td></tr>
+          <tr><td><b>deserve</b></td><td>merecer</td><td><i>You deserve to get a promotion.</i></td></tr>
+          <tr><td><b>expect</b></td><td>esperar (prever)</td><td><i>I expect to finish this week.</i></td></tr>
+          <tr><td><b>fail</b></td><td>no conseguir</td><td><i>The backup failed to start.</i></td></tr>
+          <tr><td><b>hope</b></td><td>esperar (desear)</td><td><i>I hope to pass in June.</i></td></tr>
+          <tr><td><b>learn</b></td><td>aprender</td><td><i>I'm learning to write better emails.</i></td></tr>
+          <tr><td><b>manage</b></td><td>conseguir</td><td><i>We managed to fix it.</i></td></tr>
+          <tr><td><b>need</b></td><td>necesitar</td><td><i>We need to update the certificates.</i></td></tr>
+          <tr><td><b>offer</b></td><td>ofrecerse</td><td><i>She offered to help me.</i></td></tr>
+          <tr><td><b>plan</b></td><td>planear</td><td><i>We're planning to move to the cloud.</i></td></tr>
+          <tr><td><b>pretend</b></td><td>fingir (⚠️ no "pretender")</td><td><i>He pretended to understand.</i></td></tr>
+          <tr><td><b>promise</b></td><td>prometer</td><td><i>They promised to deliver the patch.</i></td></tr>
+          <tr><td><b>refuse</b></td><td>negarse a</td><td><i>They refused to sign.</i></td></tr>
+          <tr><td><b>tend</b></td><td>soler, tender a</td><td><i>Developers tend to forget the docs.</i></td></tr>
+          <tr><td><b>threaten</b></td><td>amenazar con</td><td><i>The client threatened to cancel.</i></td></tr>
+          <tr><td><b>want / would like</b></td><td>querer</td><td><i>I'd like to improve my speaking.</i></td></tr>
+        </tbody>
+      </table>
+      <p>⚠️ Don't mix up <b>refuse</b> (negarse a <b>hacer</b> algo → to) and <b>deny</b> (negar que algo <b>pasó</b> → -ing): <i>He refused to delete it</i> ≠ <i>He denied deleting it</i>.</p>
+
+      <h3>List 3. Verb + person + to (quiero que tú…)</h3>
+      <p>Spanish says "quiero <b>que</b> revises"; English says <i>I want <b>you to</b> review</i>. Same pattern with:</p>
+      <p><b>advise, allow, ask, encourage, expect, force, invite, persuade, remind, teach, tell, want, warn, would like</b></p>
+      <p><i>My manager asked <b>me to prepare</b> the demo.</i> · <i>She told <b>us not to touch</b> production.</i> (negative: <b>not to</b>)</p>
+      <p>⚠️ <b>make</b> and <b>let</b> + person + verb <b>without to</b>: <i>She made me <b>rewrite</b> it.</i> · <i>They let us <b>install</b> it.</i></p>
+
+      <h3>List 4. Both, with the same meaning</h3>
+      <p><b>begin, start, continue, like, love, hate, prefer</b>: <i>It started <b>failing</b></i> = <i>It started <b>to fail</b></i>. Both are correct.</p>
+
+      <h3>List 5. Both, but the meaning changes</h3>
+      <table>
+        <thead><tr><th>Verb</th><th>+ -ing (the action already happened / in general)</th><th>+ to (the action comes after)</th></tr></thead>
+        <tbody>
+          <tr><td><b>remember / forget</b></td><td><i>I remember <b>meeting</b> him.</i> (recuerdo haberlo conocido)</td><td><i>Remember <b>to lock</b> your screen.</i> (acuérdate de…)</td></tr>
+          <tr><td><b>stop</b></td><td><i>Stop <b>sending</b> me reminders.</i> (deja de)</td><td><i>We stopped <b>to have</b> lunch.</i> (paramos para)</td></tr>
+          <tr><td><b>try</b></td><td><i>Try <b>restarting</b> it.</i> (prueba a)</td><td><i>I tried <b>to open</b> it.</i> (intenté)</td></tr>
+          <tr><td><b>regret</b></td><td><i>I regret <b>not learning</b> English.</i> (lamento haber…)</td><td><i>We regret <b>to inform</b> you…</i> (lamentamos informar)</td></tr>
+          <tr><td><b>go on</b></td><td><i>He went on <b>talking</b>.</i> (siguió hablando)</td><td><i>He went on <b>to explain</b> the budget.</i> (pasó a explicar)</td></tr>
+          <tr><td><b>mean</b></td><td><i>It means <b>moving</b> to Barcelona.</i> (implica)</td><td><i>I meant <b>to call</b> you.</i> (tenía intención de)</td></tr>
+          <tr><td><b>need</b></td><td><i>The server needs <b>restarting</b>.</i> (= needs to be restarted)</td><td><i>I need <b>to restart</b> it.</i></td></tr>
+        </tbody>
+      </table>
+
+      <h3>List 6. Preposition + -ing (always)</h3>
+      <p>Any verb after a preposition goes in <b>-ing</b>. The common ones:</p>
+      <p><b>look forward to, be / get used to, object to</b> (⚠️ here <i>to</i> is a preposition) · <b>interested in, succeed in, insist on, good / bad at, apologise for, think of / about, instead of, without, before, after</b></p>
+      <p><i>I look forward to <b>hearing</b> from you.</i> · <i>He insisted on <b>checking</b> every line.</i></p>
+
+      <h3>List 7. Adjectives, nouns and expressions</h3>
+      <table>
+        <thead><tr><th>+ to</th><th>+ -ing</th></tr></thead>
+        <tbody>
+          <tr><td><i>it's easy / difficult / important <b>to</b></i></td><td><i>have difficulty / trouble (in) <b>-ing</b></i> ⚠️</td></tr>
+          <tr><td><i>be able / willing / ready / likely / about <b>to</b></i></td><td><i>it's worth / there's no point / it's no use <b>-ing</b></i></td></tr>
+          <tr><td><i>a decision / chance / attempt / ability <b>to</b></i></td><td><i>spend / waste time <b>-ing</b></i></td></tr>
+        </tbody>
+      </table>
+      <p>⚠️ <i>It's difficult <b>to</b> understand</i> but <i>I have difficulty <b>understanding</b></i>: same idea, different form. A Part 4 favourite.</p>
+
+      <h3>Summary in three lines</h3>
+      <ol>
+        <li>Learn the pairs by sound: <i>enjoy working, deny breaking, hope to pass, manage to fix</i>.</li>
+        <li><i>ask / tell / want <b>someone to</b></i>; <i>make / let someone</i> + verb without <i>to</i>.</li>
+        <li>After a preposition, always <b>-ing</b>. <i>remember, forget, stop, try, regret, go on, mean</i> change meaning.</li>
+      </ol>
+    `
+  },
+  {
     id: "word-formation",
     emoji: "🧩",
     title: "Word formation (Part 3)",
