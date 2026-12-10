@@ -58,7 +58,7 @@ prepositions 14 · articles 14 · word order 8. Spelling (29) is not grammar, bu
 |---|---|---|---|
 | 4.1 | ⚠️ Nouns, quantifiers, articles: countable/uncountable, plural after numbers, *a/the/zero* | P2 | ✅ `nouns-articles` |
 | 4.2 | ⚠️ Comparison: comparatives, superlatives, *as…as*, *the more… the more* | P2, P4 | ✅ `comparison` |
-| 4.3 | Adjectives: *-ed / -ing*; gradable vs extreme (*very cold / absolutely freezing*); *too / enough* | P1, P4 | 🟡 |
+| 4.3 | Adjectives: *-ed / -ing*; gradable vs extreme (*very cold / absolutely freezing*); *too / enough* | P1, P4 | 🟡 (*too / enough*: ✅ `part4`; -ed/-ing and gradable still pending) |
 | 4.4 | Pronouns and determiners: *both / either / neither*, *each other* vs reflexives, *it / there* | P2 | 🟢 |
 
 ## 5. Lexical grammar (where grammar and vocabulary meet)
@@ -69,15 +69,15 @@ prepositions 14 · articles 14 · word order 8. Spelling (29) is not grammar, bu
 | 5.2 | ⚠️ Dependent prepositions (adjective/verb/noun + preposition), fixed phrases, *in/on/at* | P1, P2 | ✅ `prepositions` |
 | 5.3 | Phrasal verbs and collocations | P1, P2 | ✅ `phrasal-verbs` + vocabulary categories |
 | 5.4 | Confusable words (*rise/raise, borrow/lend, say/tell*) | P1 | ✅ vocabulary category `confusables` |
-| 5.5 | Fixed expressions frequent in Part 4 (*take into account, have no intention of, it's no use -ing*) | P4 | 🟡 (*no point / no use / worth*: ✅ `no-point-worth`) |
+| 5.5 | Fixed expressions frequent in Part 4 (*take into account, have no intention of, it's no use -ing*) | P4 | ✅ `part4` (20 expressions + Part 4 method), `no-point-worth` |
 
 ---
 
 ## Summary and order
 
 - **In the game:** 19 topics (1.2–5.4, except the pending ones).
-- **Pending:** 3.4, 3.5, 3.6, 4.3, 5.5 (🟡) and 1.1 (🟡, next on the plan); 3.7 and 4.4 (🟢).
-- **Order for new topics:** 1.1 → 3.5 → 4.3 → 3.4 → 5.5 → 3.6 → 4.4 → 3.7.
+- **Pending:** 3.4, 3.5, 3.6, 4.3 (only -ed/-ing and gradable) (🟡) and 1.1 (🟡, next on the plan); 3.7 and 4.4 (🟢).
+- **Order for new topics:** 1.1 → 3.5 → 4.3 → 3.4 → 3.6 → 4.4 → 3.7.
   Present tenses and word order go first because *tenses* and *word order* show up in your
   corrections.
 - **Review, by number of mistakes:** 2.1 verb patterns, 5.2 prepositions and 4.1 articles are

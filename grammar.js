@@ -819,5 +819,50 @@ const GRAMMAR = {
       { id: "wp19", text: "Part 4 — I don't think this documentary deserves to be watched. (WORTH) → I don't think this documentary ___.", answers: ["is worth watching"] },
       { id: "wp20", text: "Part 4 — There's no point in asking him for help. (WASTE) → It's ___ him for help.", answers: ["a waste of time asking", "a waste of time to ask"] }
     ]
+  },
+  "part4": {
+    title: "Part 4: key word transformation (fixed expressions, too / enough)",
+    emoji: "🔄",
+    topicId: "part4",
+    items: [
+      // too / enough
+      { id: "kw1", text: "The server room is ___ hot for anyone to work in. (demasiado)", answers: ["too"] },
+      { id: "kw2", text: "The laptop isn't powerful ___ to run the simulation.", answers: ["enough"] },
+      { id: "kw3", text: "We don't have ___ time to finish the tests today. (suficiente, delante del sustantivo)", answers: ["enough"] },
+      { id: "kw4", text: "The instructions were too complicated ___ me to follow.", answers: ["for"] },
+      { id: "kw5", text: "The rack is too heavy for me to ___. (lift, ⚠️ sin repetir el objeto)", answers: ["lift"] },
+      { id: "kw6", text: "There are too ___ alerts: nobody reads them any more.", answers: ["many"] },
+      { id: "kw7", text: "He speaks English well ___ to give the talk.", answers: ["enough"] },
+      { id: "kw8", text: "Part 4 — The office was so noisy that I couldn't concentrate. (TOO) → The office was ___ concentrate.", answers: ["too noisy for me to"] },
+      { id: "kw9", text: "Part 4 — The bridge is too weak for heavy lorries. (STRONG) → The bridge ___ for heavy lorries.", answers: ["isn't strong enough", "is not strong enough"] },
+      { id: "kw10", text: "Part 4 — The app is too slow to use in production. (ENOUGH) → The app ___ to use in production.", answers: ["isn't fast enough", "is not fast enough", "isn't quick enough", "is not quick enough"] },
+      { id: "kw11", text: "Part 4 — The candidate doesn't have enough experience for the job. (TOO) → The candidate ___ for the job.", answers: ["is too inexperienced", "has too little experience"] },
+      { id: "kw12", text: "Part 4 — It was such a short meeting that we couldn't decide anything. (TOO) → The meeting ___ to decide anything.", answers: ["was too short for us", "was too short"] },
+      // expresiones fijas (5.5)
+      { id: "kw13", text: "Part 4 — You should consider the time difference. (ACCOUNT) → You should ___ the time difference.", answers: ["take into account"] },
+      { id: "kw14", text: "Part 4 — I'm not planning to change jobs. (INTENTION) → I ___ jobs.", answers: ["have no intention of changing"] },
+      { id: "kw15", text: "Part 4 — It was hard for us to find the bug. (DIFFICULTY) → We ___ the bug.", answers: ["had difficulty finding", "had difficulty in finding"] },
+      { id: "kw16", text: "Part 4 — You don't have to restart the server. (NEED) → There ___ the server.", answers: ["is no need to restart", "'s no need to restart"] },
+      { id: "kw17", text: "Part 4 — The demo was going to start in a moment. (ABOUT) → The demo ___ start.", answers: ["was about to"] },
+      { id: "kw18", text: "Part 4 — Who is responsible for the backups? (CHARGE) → Who ___ the backups?", answers: ["is in charge of"] },
+      { id: "kw19", text: "Part 4 — Thirty companies participated in the hackathon. (PART) → Thirty companies ___ the hackathon.", answers: ["took part in"] },
+      { id: "kw20", text: "Part 4 — You can decide which tool we use. (UP) → It ___ which tool we use.", answers: ["is up to you", "'s up to you"] },
+      { id: "kw21", text: "Part 4 — The release will probably be late. (LIKELY) → The release ___ late.", answers: ["is likely to be"] },
+      { id: "kw22", text: "Part 4 — We have no more disk space. (RUN) → We ___ disk space.", answers: ["have run out of", "'ve run out of"] },
+      { id: "kw23", text: "Part 4 — The manager said the outage was my fault. (BLAMED) → The manager ___ the outage.", answers: ["blamed me for"] },
+      { id: "kw24", text: "Part 4 — We had to cancel the launch; there was nothing else we could do. (CHOICE) → We ___ cancel the launch.", answers: ["had no choice but to"] },
+      { id: "kw25", text: "Part 4 — It's the first time I've used Terraform. (NEVER) → I ___ Terraform before.", answers: ["have never used", "'ve never used"] },
+      { id: "kw26", text: "Part 4 — I spent two hours configuring the VPN. (TOOK) → It ___ configure the VPN.", answers: ["took me two hours to"] },
+      { id: "kw27", text: "Part 4 — She managed to fix the memory leak. (SUCCEEDED) → She ___ the memory leak.", answers: ["succeeded in fixing"] },
+      { id: "kw28", text: "Part 4 — I still haven't decided about the course. (MIND) → I still haven't ___ about the course.", answers: ["made up my mind"] },
+      { id: "kw29", text: "Part 4 — I'm excited about meeting the new team. (LOOKING) → I'm ___ the new team.", answers: ["looking forward to meeting"] },
+      { id: "kw30", text: "Part 4 — I can't understand this error message. (SENSE) → I can't ___ this error message.", answers: ["make sense of"] },
+      { id: "kw31", text: "Part 4 — Most of the team support remote work. (FAVOUR) → Most of the team ___ remote work.", answers: ["are in favour of", "is in favour of", "are in favor of", "is in favor of"] },
+      { id: "kw32", text: "Part 4 — Working at night isn't strange for me any more. (USED) → I ___ at night.", answers: ["am used to working", "'m used to working", "have got used to working", "'ve got used to working"] },
+      { id: "kw33", text: "We need to take the budget ___ account.", answers: ["into"] },
+      { id: "kw34", text: "I have no intention ___ resigning.", answers: ["of"] },
+      { id: "kw35", text: "There's no ___ to print it: I'll read it on screen. (no hace falta)", answers: ["need"] },
+      { id: "kw36", text: "We had no choice ___ to roll back the release.", answers: ["but"] }
+    ]
   }
 };

@@ -1453,6 +1453,144 @@ const TOPICS = [
     `
   },
   {
+    id: "part4",
+    emoji: "🔄",
+    title: "Part 4: key word transformation (method, fixed expressions, too / enough)",
+    html: `
+      <p class="hint">📎 Academy practice tests (2026-12): Part 4 is where you lose the most points. This topic is about the <b>skill</b> of transforming, plus two families that only live here: <b>fixed expressions</b> and <b>too / enough</b>. The other families (passive, wish, reported speech…) are in their own topics, see the map in Step 3.</p>
+
+      <div class="inshort"><h3>In short</h3>
+        <p>Say <b>the same thing</b> with <b>another structure</b>, using the word in CAPITALS, in <b>2 to 5 words</b>. (Decir lo mismo con otra estructura.)</p>
+        <ol>
+          <li>The key word tells you the structure: <i>TOO</i> → too + adjective + to; <i>INTENTION</i> → have no intention of + -ing.</li>
+          <li>Keep the meaning <b>exactly</b>: same tense, same negative, same person.</li>
+          <li>Count the words. More than 5 = wrong structure. Never leave it blank: half an answer gets 1 point.</li>
+        </ol>
+      </div>
+
+      <h3>Step 1. How it's marked (this changes how you answer)</h3>
+      <ul>
+        <li>6 questions, <b>2 points each</b>. Each answer has <b>two halves of 1 point</b>: usually the structure of the key word + the change of tense/person/order. One half right = 1 point.</li>
+        <li><b>2 to 5 words</b>, including the key word. Contractions count as <b>two</b> words: <i>didn't</i> = <i>did not</i>.</li>
+        <li>The key word <b>can't change</b>: ✗ <i>SUGGEST → suggested</i>, ✗ <i>TOO → to</i>.</li>
+        <li>Spelling must be correct. Don't write anything outside the gap.</li>
+      </ul>
+
+      <h3>Step 2. The method in 5 steps</h3>
+      <ol>
+        <li><b>Read the key word first.</b> Ask: "what structure does this word always go with?" (<i>WORTH</i> → -ing; <i>DESPITE</i> → noun/-ing; <i>WISH</i> → past).</li>
+        <li><b>Compare the two sentences.</b> Underline what the second one is missing: the subject? the verb? the time? a negative?</li>
+        <li><b>Write it, then count.</b> More than 5 words means you chose the wrong structure, not that you need to squeeze it.</li>
+        <li><b>Check the meaning.</b> Is the tense the same? Did a negative disappear (or appear)? Is it still <i>me</i>, not <i>us</i>?</li>
+        <li><b>Not sure? Write your best guess.</b> A blank is 0; half a structure can be 1.</li>
+      </ol>
+      <p>Example with the method: <i>"I'm not planning to change jobs." (INTENTION) → I ______ jobs.</i></p>
+      <ol>
+        <li>INTENTION → <i>have no intention <b>of</b> + -ing</i>.</li>
+        <li>The gap needs the verb (<i>have</i>) and <i>change</i>.</li>
+        <li><i>have no intention of changing</i> = 5 words ✅.</li>
+        <li>Negative kept (<i>not planning</i> → <i>no intention</i>), present kept, still <i>I</i>.</li>
+      </ol>
+
+      <h3>Step 3. The map: key word → family → topic</h3>
+      <p>Most key words point to a structure you already studied. When you fail one, go to its topic:</p>
+      <table>
+        <thead><tr><th>If the key word is…</th><th>The family is…</th><th>Topic</th></tr></thead>
+        <tbody>
+          <tr><td><i>WISH, IF ONLY, RATHER</i></td><td>unreal past</td><td>Unreal past</td></tr>
+          <tr><td><i>UNLESS, PROVIDED, WOULD</i></td><td>conditionals</td><td>Conditionals</td></tr>
+          <tr><td><i>BEEN, BY, HAD</i> (+ a past participle)</td><td>passive, have something done</td><td>Passive</td></tr>
+          <tr><td><i>MUST, CAN'T, MIGHT</i> + have</td><td>deduction</td><td>Modals of deduction</td></tr>
+          <tr><td><i>ACCUSED, DENIED, ADVISED, ASKED</i></td><td>reporting verbs</td><td>Reported speech</td></tr>
+          <tr><td><i>SINCE, FOR, NEVER, TIME</i></td><td>present perfect</td><td>Present perfect</td></tr>
+          <tr><td><i>AS, THAN, MORE, LESS</i></td><td>comparison</td><td>Comparison</td></tr>
+          <tr><td><i>SUCH, SO</i></td><td>so / such</td><td>So / such</td></tr>
+          <tr><td><i>DESPITE, SPITE, ALTHOUGH</i></td><td>contrast</td><td>Linkers</td></tr>
+          <tr><td><i>POINT, USE, WORTH, WASTE</i></td><td>"no tiene sentido / vale la pena"</td><td>No point / worth</td></tr>
+          <tr><td>a phrasal verb (<i>UP, OFF, OUT</i>)</td><td>phrasal verbs</td><td>Phrasal verbs, Get</td></tr>
+          <tr><td><i>TOO, ENOUGH</i></td><td>too / enough</td><td>👉 here, Step 4</td></tr>
+          <tr><td>a noun (<i>ACCOUNT, INTENTION, CHARGE, CHOICE…</i>)</td><td>fixed expressions</td><td>👉 here, Step 5</td></tr>
+        </tbody>
+      </table>
+
+      <h3>Step 4. Too / enough: "demasiado" and "suficiente"</h3>
+      <p>Two Spanish ideas, and the exam swaps one for the other:</p>
+      <p><i>La caja es <b>demasiado</b> pesada para levantarla.</i> = <i>La caja <b>no</b> es <b>lo bastante</b> ligera para levantarla.</i></p>
+      <ul>
+        <li><i>The box is <b>too heavy</b> (for me) <b>to lift</b>.</i></li>
+        <li><i>The box <b>isn't light enough</b> (for me) <b>to lift</b>.</i></li>
+      </ul>
+      <p><b>The trick:</b> <i>too</i> + adjective = <i>not</i> + <b>opposite</b> adjective + <i>enough</i>. (heavy ↔ light, slow ↔ fast, weak ↔ strong, young ↔ old.)</p>
+      <p><b>Four rules:</b></p>
+      <ol>
+        <li><b>too</b> goes <b>before</b> the adjective: <i>too slow</i>. <b>enough</b> goes <b>after</b> the adjective: <i>fast enough</i> (✗ <i>enough fast</i>). But <b>before</b> a noun: <i>enough time</i>.</li>
+        <li>Who? → <b>for</b> + person: <i>too difficult <b>for me</b> to follow</i> (✗ <i>too difficult that I can't follow</i>).</li>
+        <li>Don't repeat the object: <i>too heavy for me to lift</i> (✗ <i>to lift <b>it</b></i>). The box is already the subject.</li>
+        <li>With nouns: <b>too much</b> + uncountable (<i>too much noise</i>), <b>too many</b> + plural (<i>too many alerts</i>). ✗ <i>too much difficult</i>: before an adjective it's only <i>too</i>.</li>
+      </ol>
+      <p><b>The classic Part 4 swap: <i>so … that</i> → <i>too … to</i></b></p>
+      <p><i>The office was <b>so noisy that</b> I couldn't concentrate. (TOO)</i> → The office was <b>too noisy for me to</b> concentrate.</p>
+      <p>⚠️ Spanish trap: "demasiado" also means "very" in casual Spanish ("es demasiado bueno"). In English <i>too</i> is always <b>negative</b>: something is a problem. <i>This course is too good</i> ✗ → <i>This course is <b>really</b> good</i>.</p>
+
+      <h3>Step 5. Fixed expressions: learn them as one block</h3>
+      <p>These don't follow a grammar rule: they're fixed. In Part 4 the key word is usually the <b>noun</b> in the middle. Learn the whole block, with its preposition and the form of the verb after it.</p>
+      <table>
+        <thead><tr><th>En español</th><th>Normal verb</th><th>Fixed expression (key word)</th></tr></thead>
+        <tbody>
+          <tr><td>tener en cuenta</td><td>consider</td><td>take <b>into ACCOUNT</b></td></tr>
+          <tr><td>no tener intención de</td><td>not plan to</td><td>have no <b>INTENTION of</b> + -ing</td></tr>
+          <tr><td>costarle a uno</td><td>be hard to</td><td>have <b>DIFFICULTY</b> (in) + -ing</td></tr>
+          <tr><td>no hace falta</td><td>don't have to</td><td>there's no <b>NEED</b> to</td></tr>
+          <tr><td>estar a punto de</td><td>be going to (now)</td><td>be <b>ABOUT</b> to</td></tr>
+          <tr><td>estar a cargo de</td><td>be responsible for</td><td>be in <b>CHARGE of</b></td></tr>
+          <tr><td>participar en</td><td>participate in</td><td>take <b>PART in</b></td></tr>
+          <tr><td>depende de ti</td><td>you decide</td><td>it's <b>UP to</b> you (to)</td></tr>
+          <tr><td>probablemente</td><td>probably will</td><td>be <b>LIKELY</b> to</td></tr>
+          <tr><td>quedarse sin</td><td>have no more</td><td><b>RUN</b> out of</td></tr>
+          <tr><td>echar la culpa</td><td>say it's sb's fault</td><td><b>BLAME</b> sb for + -ing / noun</td></tr>
+          <tr><td>no quedar más remedio</td><td>have to</td><td>have no <b>CHOICE</b> but to</td></tr>
+          <tr><td>es la primera vez</td><td>first time</td><td>have <b>NEVER</b> … before</td></tr>
+          <tr><td>tardar (tiempo)</td><td>spend X -ing</td><td>it <b>TOOK</b> me X to</td></tr>
+          <tr><td>conseguir</td><td>manage to</td><td><b>SUCCEED</b> in + -ing</td></tr>
+          <tr><td>decidirse</td><td>decide</td><td>make up my <b>MIND</b></td></tr>
+          <tr><td>tener ganas de</td><td>be excited about</td><td>be <b>LOOKING</b> forward to + -ing</td></tr>
+          <tr><td>entender (algo confuso)</td><td>understand</td><td>make <b>SENSE</b> of</td></tr>
+          <tr><td>estar a favor de</td><td>support</td><td>be in <b>FAVOUR</b> of</td></tr>
+          <tr><td>estar acostumbrado</td><td>be normal for me</td><td>be / get <b>USED</b> to + -ing</td></tr>
+        </tbody>
+      </table>
+      <p><b>The -ing pattern again:</b> many of these end in a preposition (<i>of, in, to</i>), so the verb after them is <b>-ing</b>, the same rule as in Verb patterns and Prepositions: <i>intention of chang<b>ing</b></i>, <i>succeeded in fix<b>ing</b></i>, <i>looking forward to meet<b>ing</b></i>.</p>
+      <p>⚠️ The exceptions with <b>to + verb</b>: <i>no need <b>to</b></i>, <i>about <b>to</b></i>, <i>likely <b>to</b></i>, <i>no choice but <b>to</b></i>, <i>it took me two hours <b>to</b></i>. Here <i>to</i> is part of the infinitive, not a preposition.</p>
+
+      <h3>Summary in three lines</h3>
+      <ol>
+        <li>Key word → structure → write → <b>count (2-5)</b> → check tense and negative.</li>
+        <li><i>too</i> + adjective = <i>not</i> + opposite adjective + <i>enough</i>; <i>for me to</i>, without repeating the object.</li>
+        <li>Fixed expressions are blocks: learn the preposition, and after a preposition use <b>-ing</b>.</li>
+      </ol>
+
+      <h3>Extra details (once the above is clear)</h3>
+      <ul>
+        <li><b>The most common ways to lose half a point:</b> changing the tense (<i>is</i> instead of <i>was</i>), losing the negative, writing the right structure with the wrong preposition (<i>intention <b>to</b></i>), or 6 words.</li>
+        <li><b>Contractions:</b> <i>it's</i> and <i>isn't</i> count as two words, so <i>There is no need to restart</i> and <i>There's no need to restart</i> are the same length.</li>
+        <li><b>enough</b> can be the key word in both forms: <i>big <b>enough</b></i> (adjective) and <i><b>enough</b> money</i> (noun).</li>
+        <li><b>take into account</b>: with a long object, the object goes at the end (<i>take into account the time difference</i>); with a short one, in the middle (<i>take it into account</i>).</li>
+      </ul>
+
+      <h3>Reference table: too / enough</h3>
+      <table>
+        <thead><tr><th>Structure</th><th>Example</th></tr></thead>
+        <tbody>
+          <tr><td>too + adjective + (for sb) + to</td><td><i>The manual is too long for me to read.</i></td></tr>
+          <tr><td>(not) + adjective + enough + (for sb) + to</td><td><i>The app isn't fast enough to use in production.</i></td></tr>
+          <tr><td>(not) enough + noun + to</td><td><i>We don't have enough time to test it.</i></td></tr>
+          <tr><td>too much + uncountable / too many + plural</td><td><i>too much noise · too many meetings</i></td></tr>
+          <tr><td>so + adjective + that ↔ too … to</td><td><i>so noisy that I couldn't… ↔ too noisy for me to…</i></td></tr>
+        </tbody>
+      </table>
+    `
+  },
+  {
     id: "writing-overview",
     group: "writing",
     emoji: "✍️",
