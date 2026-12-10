@@ -35,3 +35,6 @@ corrections/
 # Llevan nombre real, tutor y contexto de trabajo. GitHub Pages es PÚBLICO
 # aunque el repo sea privado: nunca subirlos.
 reportes/
+
+# Recopilación de mis errores reales (sale de corrections/, que es privado; Pages es público)
+notebooklm/my-mistakes.md
