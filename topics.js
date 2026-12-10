@@ -172,7 +172,6 @@ const TOPICS = [
     emoji: "🔀",
     title: "Verb patterns: -ing vs to + infinitive",
     html: `
-
       <div class="inshort">
         <h3>In short</h3>
         <p>When two verbs go together, <b>the first verb decides</b> the form of the second: <b>-ing</b> or <b>to</b> + verb.</p>
@@ -182,45 +181,89 @@ const TOPICS = [
           <li>After a <b>preposition</b> → always <b>-ing</b> (<i>interested in learning</i>). "Quiero que revises" → <i>I want <b>you to check</b></i> (✗ <i>want that you</i>).</li>
         </ol>
       </div>
-      <p>Spanish uses the infinitive after almost every verb (<i>recomiendo <b>hacer</b>, sugiero <b>ir</b>, evito <b>comer</b></i>). English doesn't: <b>each verb demands its own pattern</b>, and translation won't tell you which one.</p>
 
-      <h3>1. Verb + -ing</h3>
-      <p>enjoy, suggest, <b>recommend</b>, avoid, admit, deny, finish, mind, practise, imagine, risk, consider, keep (on), give up, put off</p>
-      <p><i>I'd recommend <b>using</b> a password manager.</i> · <i>You should avoid <b>deploying</b> on Fridays.</i> · <i>Would you mind <b>sharing</b> your screen?</i></p>
-      <p>⚠️ <b>Your fossilised error:</b> ✗ <i>I recommend to use…</i> → ✓ <i>I recommend <b>using</b>…</i> (or <i>I recommend <b>that you use</b>…</i>). Recommend works like <i>suggest</i> — never with <i>to</i>.</p>
+      <h3>Step 1. The problem: Spanish always uses the infinitive</h3>
+      <p>In Spanish, the second verb is almost always an infinitive: <i>recomiendo <b>usar</b></i>, <i>decidimos <b>migrar</b></i>, <i>evito <b>desplegar</b></i>.</p>
+      <p>In English there are <b>two possible forms</b>, and <b>the first verb chooses</b>:</p>
+      <table>
+        <thead><tr><th>Español</th><th>English</th></tr></thead>
+        <tbody>
+          <tr><td>Recomiendo <b>usar</b> un gestor de contraseñas.</td><td><i>I recommend <b>using</b> a password manager.</i></td></tr>
+          <tr><td>Decidimos <b>migrar</b> a Kubernetes.</td><td><i>We decided <b>to migrate</b> to Kubernetes.</i></td></tr>
+        </tbody>
+      </table>
+      <p>Same structure in Spanish, two different forms in English. That's the whole topic: <b>learn which form each verb wants</b>.</p>
 
-      <h3>2. Verb + to + infinitive</h3>
-      <p>want, need, decide, hope, plan, promise, agree, refuse, manage, afford, offer, seem, expect, learn</p>
-      <p><i>We decided <b>to migrate</b> to Kubernetes.</i> · <i>I can't afford <b>to lose</b> this client.</i></p>
+      <h3>Step 2. A clue: "to" points to the future</h3>
+      <p>There's no perfect rule, but this tendency helps with most verbs:</p>
+      <ul>
+        <li><b>to</b> + verb → the action is <b>still in the future</b>: a goal, a plan, a wish. <i>want, decide, hope, plan, promise, agree, refuse, offer, expect</i>.<br>
+          <i>We <b>decided to migrate</b>.</i> (first you decide, the migration comes later)</li>
+        <li><b>-ing</b> → the action is <b>the activity itself</b>, something you do, like or avoid. <i>enjoy, avoid, finish, mind, practise, keep, give up, suggest, recommend</i>.<br>
+          <i>I <b>enjoy coding</b>.</i> · <i>You should <b>avoid deploying</b> on Fridays.</i></li>
+      </ul>
+      <p>It's a clue, not a law: <i>suggest</i> and <i>recommend</i> talk about the future and still take <b>-ing</b>. Those two you just memorise.</p>
+      <p>⚠️ <b>Your fossilised error:</b> ✗ <i>I recommend to use…</i> → ✓ <i>I recommend <b>using</b>…</i> (or <i>I recommend <b>that you use</b>…</i>). <i>Recommend</i> works like <i>suggest</i>: never with <i>to</i>.</p>
 
-      <h3>3. Same verb, different meaning</h3>
-      <p><b>remember to do</b> = don't forget (the action comes after): <i>Remember <b>to lock</b> your laptop.</i><br>
-         <b>remember doing</b> = have a memory of it (the action came before): <i>I remember <b>installing</b> it.</i></p>
-      <p><b>stop doing</b> = quit: <i>He stopped <b>smoking</b>.</i><br>
-         <b>stop to do</b> = pause in order to do something else: <i>I stopped <b>to buy</b> a coffee.</i></p>
-      <p><b>forget doing</b> = forget a past memory (mostly <i>I'll never forget…</i>): <i>I'll never forget <b>seeing</b> the launch.</i><br>
-         <b>forget to do</b> = not do something you had to do: <i>I forgot <b>to send</b> the invoice.</i></p>
-      <p><b>regret doing</b> = be sorry about something you did: <i>I regret <b>not learning</b> English earlier.</i><br>
-         <b>regret to do</b> = formal bad news (<i>regret to inform / to say</i>): <i>We regret <b>to inform</b> you that…</i></p>
-      <p><b>try doing</b> = experiment, to see if it works: <i>Try <b>restarting</b> the router.</i><br>
-         <b>try to do</b> = make an effort (often difficult or failed): <i>I tried <b>to open</b> the file, but it was corrupted.</i></p>
-      <p><b>Same meaning with both</b>: <i>begin, start, continue, love, hate, prefer, intend</i> — <i>I prefer <b>working</b> / <b>to work</b> in the morning.</i></p>
+      <h3>Step 3. Verbs that change meaning: the same clue works</h3>
+      <p>A few verbs accept both forms, but the meaning changes. The "to = future" clue explains them:</p>
+      <table>
+        <thead><tr><th>Verb</th><th>+ to (the action comes <b>after</b>)</th><th>+ -ing (the action came <b>before</b> / is the activity)</th></tr></thead>
+        <tbody>
+          <tr><td><b>remember</b></td><td><i>Remember <b>to lock</b> your laptop.</i> (acuérdate de…)</td><td><i>I remember <b>installing</b> it.</i> (recuerdo haberlo…)</td></tr>
+          <tr><td><b>forget</b></td><td><i>I forgot <b>to send</b> the invoice.</i> (no lo hice)</td><td><i>I'll never forget <b>seeing</b> the launch.</i> (un recuerdo)</td></tr>
+          <tr><td><b>stop</b></td><td><i>I stopped <b>to buy</b> a coffee.</i> (paré <b>para</b> comprar)</td><td><i>He stopped <b>smoking</b>.</i> (dejó de fumar)</td></tr>
+          <tr><td><b>try</b></td><td><i>I tried <b>to open</b> it, but it was corrupted.</i> (intentar, esforzarse)</td><td><i>Try <b>restarting</b> the router.</i> (probar a ver si funciona)</td></tr>
+          <tr><td><b>regret</b></td><td><i>We regret <b>to inform</b> you…</i> (lamentamos comunicar: formal, bad news)</td><td><i>I regret <b>not learning</b> English earlier.</i> (me arrepiento)</td></tr>
+        </tbody>
+      </table>
 
-      <h3>3b. Verb + object + to-infinitive</h3>
-      <p><i>advise, allow, ask, encourage, expect, force, invite, persuade, remind, teach, tell, want, warn</i> + <b>someone + to do</b>:</p>
-      <p><i>Our manager encouraged <b>us to take</b> the exam.</i> · <i>IT warned <b>us not to click</b> suspicious links.</i> (negative: <b>not to</b>)</p>
-      <p>⚠️ Spanish says <i>quiero <b>que</b> vengas</i>; English has no <i>that</i> clause here: ✗ <i>I want that you come</i> → ✓ <i>I want <b>you to come</b></i>.</p>
+      <h3>Step 4. "Quiero que vengas": verb + person + to</h3>
+      <p>Spanish says <i>quiero <b>que</b> vengas</i>. English has <b>no <i>that</i></b> here: verb + <b>person</b> + <b>to</b> + verb.</p>
+      <ul>
+        <li><i>Quiero que revises el log.</i> → <i>I want <b>you to check</b> the log.</i> (✗ <i>I want that you check</i>)</li>
+        <li><i>Nos animó a hacer el examen.</i> → <i>She encouraged <b>us to take</b> the exam.</i></li>
+        <li>Negative: <b>not to</b>: <i>IT warned <b>us not to click</b> suspicious links.</i></li>
+      </ul>
+      <p>Verbs like this: <i>want, ask, tell, advise, allow, encourage, expect, force, invite, persuade, remind, teach, warn</i>.</p>
 
-      <h3>4. After a preposition → always -ing</h3>
-      <p><i>interested <b>in learning</b>, thinking <b>about taking</b>, good <b>at explaining</b>, <b>before leaving</b>, <b>without testing</b></i></p>
-      <p><b>Trap: sometimes "to" is a preposition</b>, not part of an infinitive — then -ing follows:<br>
-         <i>I look forward <b>to hearing</b> from you.</i> (✗ <i>to hear</i>) · <i>I'm used <b>to working</b> remotely.</i> (= I'm accustomed to it)</p>
-      <p>Compare <i>I <b>used to work</b> in an office</i> (past habit, no longer true) with <i>I'm <b>used to working</b> remotely</i> (it's normal for me now).</p>
-      <p><b>get used to + -ing / noun</b> = the <b>process</b> of becoming accustomed: <i>I'm <b>getting used to waking</b> up at 6.</i> · <i>It took me months to <b>get used to</b> the open-plan office.</i></p>
+      <h3>Step 5. After a preposition: always -ing</h3>
+      <p>Any verb after a preposition (<i>in, at, about, of, before, without…</i>) goes in <b>-ing</b>. Spanish uses the infinitive here too, so be careful:</p>
+      <ul>
+        <li><i>Estoy interesado en aprender</i> → <i>I'm interested <b>in learning</b>.</i></li>
+        <li><i>Nunca subas a producción sin probar</i> → <i>Never push to production <b>without testing</b>.</i></li>
+      </ul>
+      <p>⚠️ <b>The trap: sometimes <i>to</i> is a preposition</b>, not part of an infinitive, so -ing follows:</p>
+      <ul>
+        <li><i>I look forward <b>to hearing</b> from you.</i> (✗ <i>to hear</i>)</li>
+        <li><i>I'm used <b>to working</b> remotely.</i> (= estoy acostumbrado)</li>
+      </ul>
+      <p>Test: if you can put a noun after the <i>to</i> (<i>I look forward to <b>the meeting</b></i>), it's a preposition → <b>-ing</b>.</p>
+
+      <h3>Extra details (once the above is clear)</h3>
+      <ul>
+        <li><b>Same meaning with both forms</b>: <i>begin, start, continue, love, hate, prefer, intend</i>. <i>I prefer <b>working</b> / <b>to work</b> in the morning.</i></li>
+        <li><b>used to</b> vs <b>be used to</b>: <i>I <b>used to work</b> in an office</i> (past habit, no longer true) ≠ <i>I'm <b>used to working</b> remotely</i> (it's normal for me now).</li>
+        <li><b>get used to + -ing / noun</b> = the <b>process</b> of becoming accustomed: <i>I'm <b>getting used to waking</b> up at 6.</i> · <i>It took me months to <b>get used to</b> the open-plan office.</i></li>
+      </ul>
+
+      <h3>Reference table</h3>
+      <table>
+        <thead><tr><th>Pattern</th><th>Verbs</th></tr></thead>
+        <tbody>
+          <tr><td>verb + <b>-ing</b></td><td>enjoy, suggest, <b>recommend</b>, avoid, admit, deny, finish, mind, practise, imagine, risk, consider, keep (on), give up, put off</td></tr>
+          <tr><td>verb + <b>to</b></td><td>want, need, decide, hope, plan, promise, agree, refuse, manage, afford, offer, seem, expect, learn</td></tr>
+          <tr><td>both, <b>different meaning</b></td><td>remember, forget, stop, try, regret</td></tr>
+          <tr><td>both, <b>same meaning</b></td><td>begin, start, continue, love, hate, prefer, intend</td></tr>
+          <tr><td>verb + <b>person + to</b></td><td>want, ask, tell, advise, allow, encourage, expect, force, invite, persuade, remind, teach, warn</td></tr>
+          <tr><td>preposition + <b>-ing</b></td><td>interested in, good at, think about, before, without, look forward to, be / get used to</td></tr>
+        </tbody>
+      </table>
 
       <h3>Useful in Part 4 transformations</h3>
       <p><i>"Why don't we postpone the meeting?" she said. (SUGGESTED)</i> → She <b>suggested postponing</b> the meeting.</p>
       <p><i>I'm sorry I didn't reply sooner. (REGRET)</i> → I <b>regret not replying</b> sooner.</p>
+      <p><i>"Don't forget to lock your laptop," my boss said. (REMINDED)</i> → My boss <b>reminded me to lock</b> my laptop.</p>
     `
   },
   {

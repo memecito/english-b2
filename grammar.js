@@ -54,7 +54,13 @@ const GRAMMAR = {
       { id: "rel31", text: "My manager is the woman ___ is sitting next to the window.", answers: ["who", "that"] },
       { id: "rel32", text: "Ms García, ___ I met at the kick-off, is head of Procurement.", answers: ["who", "whom"] },
       { id: "rel33", text: "The cloud budget, ___ is quite limited, will be reviewed in January.", answers: ["which"] },
-      { id: "rel34", text: "Do you know the startup ___ founder used to work at NASA?", answers: ["whose"] }
+      { id: "rel34", text: "Do you know the startup ___ founder used to work at NASA?", answers: ["whose"] },
+      // practice test 2026-12-04 (Part 2): "of which", "those who", spot the main verb
+      { id: "rel35", text: "We have three data centres, the largest of ___ is in Frankfurt.", answers: ["which"] },
+      { id: "rel36", text: "The team tested five tools, ___ of which worked with our VPN. (ninguna)", answers: ["none"] },
+      { id: "rel37", text: "For those ___ prefer the terminal, there is also a CLI version.", answers: ["who"] },
+      { id: "rel38", text: "Kubernetes, an open-source platform created at Google, ___ become the standard for containers. (⚠️ falta el verbo principal)", answers: ["has"] },
+      { id: "rel39", text: "Our CTO, a former NASA engineer, ___ joined the company last year and now leads the cloud team. (⚠️ ¿hay ya verbo principal?)", answers: ["who"] }
     ]
   },
   "present-perfect": {
@@ -170,7 +176,18 @@ const GRAMMAR = {
       { id: "wf22", text: "Sharing credentials on Slack is totally ___. (RESPONSIBLE)", answers: ["irresponsible"] },
       { id: "wf23", text: "Installing pirated software on a work laptop is ___. (LEGAL)", answers: ["illegal"] },
       { id: "wf24", text: "The website will be ___ during the maintenance window. (AVAILABLE)", answers: ["unavailable"] },
-      { id: "wf25", text: "The server went down ___, in the middle of the demo. (EXPECT)", answers: ["unexpectedly"] }
+      { id: "wf25", text: "The server went down ___, in the middle of the demo. (EXPECT)", answers: ["unexpectedly"] },
+      // practice test 2026-12-04 (Part 3): word class from the words around the gap
+      { id: "wf26", text: "These new cancer ___ were designed with the help of AI. (TREAT)", answers: ["treatments"] },
+      { id: "wf27", text: "The benefits of automation are ___: fewer errors, faster deploys and less stress. (NUMBER)", answers: ["numerous"] },
+      { id: "wf28", text: "Sitting at a desk all day is bad for your blood ___. (CIRCULATE)", answers: ["circulation"] },
+      { id: "wf29", text: "The ___ of remote work has grown enormously since 2020. (POPULAR)", answers: ["popularity"] },
+      { id: "wf30", text: "There is a ___ that the launch will be delayed until spring. (POSSIBLE)", answers: ["possibility"] },
+      { id: "wf31", text: "One click on a phishing link can cause a malware ___. (INFECT)", answers: ["infection"] },
+      { id: "wf32", text: "The bug affects very few users: the headlines ___ the problem. (ESTIMATE)", answers: ["overestimate", "overestimated"] },
+      { id: "wf33", text: "The migration took twice as long as planned: we ___ how complex it was. (ESTIMATE) ⚠️ ✗ sub-", answers: ["underestimated"] },
+      { id: "wf34", text: "Eating at your desk is quite ___ if you never clean your keyboard. (HYGIENE)", answers: ["unhygienic"] },
+      { id: "wf35", text: "The new robot can work in ___ conditions, such as deep space. (EXTREME → adjetivo, ¡ya es adjetivo!)", answers: ["extreme"] }
     ]
   },
   "unreal-past": {
@@ -282,7 +299,9 @@ const GRAMMAR = {
       { id: "cs6", text: "We're going to ___ our website redesigned by an agency.", answers: ["have", "get"] },
       // causativa activa: have someone do / get someone to do
       { id: "cs7", text: "I'll get IT ___ (reset) my password.", answers: ["to reset"] },
-      { id: "cs8", text: "The manager had the intern ___ (check) the logs.", answers: ["check"] }
+      { id: "cs8", text: "The manager had the intern ___ (check) the logs.", answers: ["check"] },
+      // practice test 2026-12-04 (Part 2): modal passive
+      { id: "cs9", text: "Extra servers can ___ rented by the hour if traffic grows. (pasiva con modal)", answers: ["be"] }
     ]
   },
   "modals": {
@@ -532,7 +551,10 @@ const GRAMMAR = {
       { id: "na27", text: "___ is too short to work every weekend. (life, en general)", answers: ["life"] },
       { id: "na28", text: "I'm going on ___ next month — two weeks in Portugal.", answers: ["holiday"] },
       { id: "na29", text: "I'll call you ___ week, when I'm back from the conference.", answers: ["next"] },
-      { id: "na30", text: "___ who work remotely often feel isolated. (people, en general)", answers: ["people"] }
+      { id: "na30", text: "___ who work remotely often feel isolated. (people, en general)", answers: ["people"] },
+      // practice test 2026-12-04 (Part 2): fixed phrases with an article
+      { id: "na31", text: "The new documentation offers developers ___ wealth of examples. (muchísimos)", answers: ["a"] },
+      { id: "na32", text: "Of all our services, ___ most expensive one is the database.", answers: ["the"] }
     ]
   },
   "reported-speech": {
@@ -765,7 +787,10 @@ const GRAMMAR = {
       { id: "pp40", text: "Everyone is working ___ a lot of pressure this week.", answers: ["under"] },
       // tiempo
       { id: "pp41", text: "The meeting is ___ Monday morning at ten.", answers: ["on"] },
-      { id: "pp42", text: "I'm interested ___ learning Kubernetes. (preposición + -ing)", answers: ["in"] }
+      { id: "pp42", text: "I'm interested ___ learning Kubernetes. (preposición + -ing)", answers: ["in"] },
+      // practice test 2026-12-04 (Part 2): fixed phrases
+      { id: "pp43", text: "The new fibre link ___ Madrid and Lisbon has halved the latency.", answers: ["between"] },
+      { id: "pp44", text: "After the launch, new users signed up ___ their thousands. (a miles)", answers: ["in"] }
     ]
   },
   "no-point-worth": {
