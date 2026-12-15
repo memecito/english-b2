@@ -395,6 +395,108 @@ const TOPICS = [
     `
   },
   {
+    id: "word-classes",
+    emoji: "🔤",
+    title: "Word classes: noun, adjective or adverb?",
+    html: `
+      <p class="hint">📎 Study session (2026-12-15): found while studying <i>no point / worth</i> (✗ <i>There pointless</i>, ✗ <i>not use</i>, <i>worthwhile</i> as a noun). This is the base for Part 3 (word formation) and for many Part 4 key words.</p>
+
+      <div class="inshort"><h3>In short</h3>
+        <p>Every word has a <b>job</b>: to name something, to describe a thing, or to describe an action. (Cada palabra tiene un trabajo: nombrar, describir una cosa o describir una acción.)</p>
+        <ol>
+          <li><b>Noun</b> (sustantivo) = a thing or an idea. It fits after <i>a / the / no / my</i>: <i>a <b>waste</b></i>, <i>no <b>point</b></i>.</li>
+          <li><b>Adjective</b> (adjetivo) = describes a noun. It fits in <i>a ___ thing</i> or <i>it's very ___</i>: <i>a <b>pointless</b> meeting</i>.</li>
+          <li><b>Adverb</b> (adverbio) = describes a verb, an adjective or a whole sentence. It fits in <i>she works ___</i> and usually ends in <b>-ly</b> (Spanish <b>-mente</b>).</li>
+        </ol>
+      </div>
+
+      <h3>Step 1. You already know this from Spanish</h3>
+      <p><i>La <b>solución</b> es <b>rápida</b> y funciona <b>rápidamente</b>.</i></p>
+      <p><i>The <b>solution</b> (noun) is <b>quick</b> (adjective) and works <b>quickly</b> (adverb).</i></p>
+      <p>Same three jobs, same order. The Spanish <b>-mente</b> is the English <b>-ly</b>. The difference: in English the word <b>doesn't always change</b> when its job changes (see Step 2), so you have to look at the words around it.</p>
+
+      <h3>Step 2. Noun: a thing or an idea</h3>
+      <p><b>Test:</b> can you put <i>a / the / no / my / this</i> in front of it? Then it's a noun.</p>
+      <ul>
+        <li><i>There's <b>no point</b> in waiting.</i> → No tiene <b>sentido</b> esperar.</li>
+        <li><i>It's <b>a waste</b> of time.</i> → Es una <b>pérdida</b> de tiempo.</li>
+        <li><i>It's <b>no use</b> calling him.</i> → No <b>sirve</b> de nada llamarle.</li>
+      </ul>
+      <p>Nouns also go after a preposition (<i>in <b>the meeting</b></i>) and can be plural (<i>two <b>problems</b></i>).</p>
+      <p>⚠️ <b>English trap:</b> many words are a noun <b>and</b> a verb with the same form: <i>use, waste, point, change, update, test</i>. Look at the word before:</p>
+      <ul>
+        <li><i>It's <b>a</b> waste of time</i> → <i>a</i> in front = <b>noun</b>.</li>
+        <li><i>Don't waste time</i> → it's the action = <b>verb</b>.</li>
+      </ul>
+      <p>That's why it's <i>It's <b>no</b> use</i> (✗ <i>not use</i>): <i>use</i> is a noun here, and nouns take <b>no</b>. <i>Not</i> goes with verbs: <i>I do <b>not</b> use it</i>.</p>
+
+      <h3>Step 3. Adjective: describes a noun</h3>
+      <p><b>Test:</b> does it fit in <i>a ___ thing</i> or <i>it's very ___</i>? Then it's an adjective. It goes in two places:</p>
+      <ul>
+        <li><b>Before a noun:</b> <i>a <b>pointless</b> meeting</i> → una reunión <b>inútil</b>.</li>
+        <li><b>After <i>be</i></b> (and <i>seem, look, sound, feel, become</i>): <i>The meeting <b>was pointless</b></i>.</li>
+      </ul>
+      <p>⚠️ <b>Spanish trap:</b> in Spanish adjectives change for plural (<i>cosas importantes</i>). In English, <b>never</b>: <i>two <b>important</b> things</i> (✗ <i>importants</i>).</p>
+      <p>⚠️ Some adjectives have <b>no typical ending</b>: <i>worthwhile, good, fast, hard</i>. Use the test: <i>it's very worthwhile</i> ✅ → adjective.</p>
+      <p><b>This explains <i>no point</i> vs <i>pointless</i>:</b></p>
+      <ul>
+        <li><i>There is</i> + <b>noun</b> → <i>There's no <b>point</b> waiting.</i></li>
+        <li><i>It is</i> + <b>adjective</b> → <i>It's <b>pointless</b> waiting.</i></li>
+      </ul>
+
+      <h3>Step 4. Adverb: describes an action (or an adjective, or a sentence)</h3>
+      <p><b>Test:</b> does it answer <i>how? how much? when?</i> Does it fit in <i>she works ___</i>? Then it's an adverb.</p>
+      <ul>
+        <li>With a verb: <i>She checked the logs <b>carefully</b>.</i> → con cuidado / cuidadosamente.</li>
+        <li>Before an adjective: <i><b>extremely</b> dangerous</i> → <b>extremadamente</b> peligroso.</li>
+        <li>For the whole sentence: <i><b>Unfortunately</b>, the server crashed.</i> → <b>Desafortunadamente</b>…</li>
+      </ul>
+      <p>⚠️ <b>Three traps:</b></p>
+      <ol>
+        <li><b>Not every -ly word is an adverb.</b> <i>friendly, lovely, likely, costly, daily</i> are adjectives: <i>a <b>friendly</b> colleague</i>, <i>a <b>daily</b> backup</i>.</li>
+        <li><b>Irregular adverbs:</b> <i>good → <b>well</b></i> (✗ <i>he works good</i>), <i>fast → fast</i>, <i>hard → hard</i>. And careful: <i><b>hardly</b></i> = apenas, casi no (<i>I've hardly slept</i>); <i><b>lately</b></i> = últimamente.</li>
+        <li><b>After <i>be, look, sound, feel, seem</i> → adjective, not adverb</b>, because you describe the subject, not an action: <i>The exam was <b>easy</b></i> (✗ <i>easily</i>), <i>Your idea sounds <b>good</b></i>, <i>I feel <b>bad</b></i> (✗ <i>badly</i>). Compare: <i>I passed the exam <b>easily</b></i> (how did you pass? → adverb).</li>
+      </ol>
+
+      <h3>Summary in three lines</h3>
+      <ol>
+        <li><b>Noun</b>: after <i>a / the / no / my</i> → <i>no <b>point</b></i>, <i>a <b>waste</b></i>.</li>
+        <li><b>Adjective</b>: before a noun or after <i>be / look / sound</i> → <i>a <b>worthwhile</b> course</i>, <i>it's <b>pointless</b></i>.</li>
+        <li><b>Adverb</b>: how you do something → <i>works <b>carefully</b></i>, <i>works <b>well</b></i>.</li>
+      </ol>
+
+      <h3>Extra details: how this helps in the exam</h3>
+      <ul>
+        <li><b>Part 3:</b> before choosing an ending, look at the words <b>before and after</b> the gap. <i>The launch was a big ___ (SUCCEED)</i> → after <i>a big</i> → noun → <b>success</b>. <i>The launch was very ___</i> → after <i>very</i> → adjective → <b>successful</b>. <i>We ___ migrated the database</i> → with a verb → adverb → <b>successfully</b>.</li>
+        <li><b>Part 4:</b> the key word's class tells you the structure. <i>POINT</i> is a noun → <i>there is no point</i>. <i>POINTLESS</i> is an adjective → <i>it is pointless</i>. <i>WORTH</i> is not a verb → it needs <i>be</i>.</li>
+        <li>Dictionaries mark the class: <b>n</b> (noun), <b>adj</b> (adjective), <b>adv</b> (adverb), <b>v</b> (verb). When a word is new, check it.</li>
+      </ul>
+
+      <h3>Reference table: word families</h3>
+      <table>
+        <thead><tr><th>Noun</th><th>Adjective</th><th>Adverb</th></tr></thead>
+        <tbody>
+          <tr><td>use</td><td>useful / useless</td><td>usefully</td></tr>
+          <tr><td>point</td><td>pointless</td><td>pointlessly</td></tr>
+          <tr><td>worth</td><td>worth (<i>it's worth it</i>) / worthwhile</td><td>—</td></tr>
+          <tr><td>care</td><td>careful / careless</td><td>carefully / carelessly</td></tr>
+          <tr><td>success</td><td>successful</td><td>successfully</td></tr>
+          <tr><td>danger</td><td>dangerous</td><td>dangerously</td></tr>
+          <tr><td>ease</td><td>easy</td><td>easily</td></tr>
+          <tr><td>—</td><td>good</td><td>well</td></tr>
+        </tbody>
+      </table>
+      <table>
+        <thead><tr><th>Class</th><th>Test</th><th>Typical endings</th></tr></thead>
+        <tbody>
+          <tr><td><b>Noun</b></td><td><i>a / the / no / my ___</i></td><td>-tion, -ment, -ness, -ity, -ance, -er</td></tr>
+          <tr><td><b>Adjective</b></td><td><i>a ___ thing</i> · <i>it's very ___</i></td><td>-ful, -less, -ous, -able, -ive, -al</td></tr>
+          <tr><td><b>Adverb</b></td><td><i>she works ___</i> · how?</td><td>-ly (but <i>friendly, daily</i> are adjectives)</td></tr>
+        </tbody>
+      </table>
+    `
+  },
+  {
     id: "word-formation",
     emoji: "🧩",
     title: "Word formation (Part 3)",

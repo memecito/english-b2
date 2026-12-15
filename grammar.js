@@ -142,6 +142,48 @@ const GRAMMAR = {
       { id: "vp33", text: "I prefer ___ (work) on hard problems in the morning.", answers: ["working", "to work"] }
     ]
   },
+  "word-classes": {
+    title: "Word classes: noun, adjective or adverb?",
+    emoji: "🔤",
+    topicId: "word-classes",
+    items: [
+      // ¿qué tipo de palabra es? (respuesta en inglés o en español)
+      { id: "wc1", text: "It's a WORTHWHILE course. → WORTHWHILE is a(n) ___ (noun / verb / adjective / adverb)", answers: ["adjective", "adjetivo"] },
+      { id: "wc2", text: "It's a WASTE of time. → WASTE is a(n) ___ (noun / verb / adjective / adverb)", answers: ["noun", "sustantivo"] },
+      { id: "wc3", text: "Don't WASTE time on that ticket. → WASTE is a(n) ___ (noun / verb / adjective / adverb)", answers: ["verb", "verbo"] },
+      { id: "wc4", text: "She checked the logs CAREFULLY. → CAREFULLY is a(n) ___ (noun / verb / adjective / adverb)", answers: ["adverb", "adverbio"] },
+      { id: "wc5", text: "We need a DAILY backup. → DAILY is a(n) ___ (noun / verb / adjective / adverb) ⚠️ -ly", answers: ["adjective", "adjetivo"] },
+      { id: "wc6", text: "Our new colleague is very FRIENDLY. → FRIENDLY is a(n) ___ (noun / verb / adjective / adverb)", answers: ["adjective", "adjetivo"] },
+      { id: "wc7", text: "There's no POINT in waiting. → POINT is a(n) ___ (noun / verb / adjective / adverb)", answers: ["noun", "sustantivo"] },
+      { id: "wc8", text: "UNFORTUNATELY, the server crashed again. → UNFORTUNATELY is a(n) ___ (noun / verb / adjective / adverb)", answers: ["adverb", "adverbio"] },
+      { id: "wc9", text: "The deploy was SUCCESSFUL. → SUCCESSFUL is a(n) ___ (noun / verb / adjective / adverb)", answers: ["adjective", "adjetivo"] },
+      { id: "wc10", text: "His SUCCESS surprised everyone. → SUCCESS is a(n) ___ (noun / verb / adjective / adverb)", answers: ["noun", "sustantivo"] },
+      { id: "wc11", text: "I hardly ever USE the GUI. → USE is a(n) ___ (noun / verb / adjective / adverb)", answers: ["verb", "verbo"] },
+      { id: "wc12", text: "The demo went WELL. → WELL is a(n) ___ (noun / verb / adjective / adverb)", answers: ["adverb", "adverbio"] },
+      // elegir la forma correcta
+      { id: "wc13", text: "It's ___ arguing with him. (point / pointless)", answers: ["pointless"] },
+      { id: "wc14", text: "There's no ___ arguing with him. (point / pointless)", answers: ["point"] },
+      { id: "wc15", text: "This monitoring tool is really ___. (use / useful)", answers: ["useful"] },
+      { id: "wc16", text: "It's no ___ calling him — he's on holiday. (use / useful)", answers: ["use"] },
+      { id: "wc17", text: "The new intern works very ___. (good / well)", answers: ["well"] },
+      { id: "wc18", text: "Your idea sounds ___. (good / well) ⚠️ sound + ?", answers: ["good"] },
+      { id: "wc19", text: "The exam was ___. (easy / easily)", answers: ["easy"] },
+      { id: "wc20", text: "I passed the exam ___. (easy / easily)", answers: ["easily"] },
+      { id: "wc21", text: "We have two ___ problems in production. (important / importants)", answers: ["important"] },
+      { id: "wc22", text: "The migration was ___ planned. (careful / carefully)", answers: ["carefully"] },
+      { id: "wc23", text: "It was an ___ difficult decision. (extreme / extremely)", answers: ["extremely"] },
+      { id: "wc24", text: "She works really ___ — she never stops. (hard / hardly)", answers: ["hard"] },
+      { id: "wc25", text: "I've ___ slept this week because of the release. (hard / hardly) (casi no)", answers: ["hardly"] },
+      { id: "wc26", text: "The documentation is ___ written. (bad / badly)", answers: ["badly"] },
+      { id: "wc27", text: "I feel ___ about the delay. (bad / badly)", answers: ["bad"] },
+      { id: "wc28", text: "Contributing to open source is a ___ experience. (worth / worthwhile)", answers: ["worthwhile"] },
+      // familias de palabras (mini Part 3)
+      { id: "wc29", text: "The new feature was a big ___. (SUCCEED)", answers: ["success"] },
+      { id: "wc30", text: "The launch was very ___. (SUCCEED)", answers: ["successful"] },
+      { id: "wc31", text: "We ___ migrated the database last night. (SUCCEED)", answers: ["successfully"] },
+      { id: "wc32", text: "Writing tests that nobody runs is completely ___. (POINT)", answers: ["pointless"] }
+    ]
+  },
   "word-formation": {
     title: "Word formation (Part 3)",
     emoji: "🧩",
