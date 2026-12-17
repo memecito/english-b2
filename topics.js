@@ -1497,92 +1497,143 @@ const TOPICS = [
   {
     id: "prepositions",
     emoji: "📍",
-    title: "Dependent prepositions & prepositional phrases",
+    title: "Prepositions: same as Spanish, different, or none",
     html: `
-      <p class="hint">Part 1 (multiple-choice cloze) and Part 2 (open cloze) test these all the time, and Spanish gives the wrong preposition in many of them (<i>depender <b>de</b></i> → <i>depend <b>on</b></i>). There is no rule that predicts them: learn each word <b>with</b> its preposition, as one unit. Remember: after any preposition, the verb goes in <b>-ing</b> (see Verb patterns).</p>
+      <p class="hint">📎 Rewritten 2026-12-17 after a cold test (5/17): when you're not sure, your default preposition is <b>to</b>, and it was wrong 5 times out of 5. Part 1 (multiple-choice cloze) and Part 2 (open cloze) test these all the time.</p>
 
       <div class="inshort">
         <h3>In short</h3>
-        <p>There's <b>no rule</b>: learn each word <b>together with</b> its preposition, as one unit.</p>
+        <p>Most prepositions after a word have <b>no rule</b>: compare with Spanish to know <b>when you can trust the translation</b>. (Compara con el español para saber cuándo te puedes fiar de la traducción.)</p>
         <ol>
-          <li>⚠️ Spanish often gives the wrong one: <i>depend <b>on</b>, interested <b>in</b>, married <b>to</b>, consist <b>of</b></i>. Sometimes there's none: <i>discuss the plan, attend a meeting</i>.</li>
-          <li>After any preposition → <b>-ing</b>: <i>I'm interested in <b>learning</b>.</i></li>
-          <li><b>at</b> = a point (<i>at 5, at the airport</i>) · <b>on</b> = days and surfaces (<i>on Monday</i>) · <b>in</b> = months, years, inside (<i>in May, in the room</i>).</li>
+          <li>🟢 <b>Same as Spanish</b> → translate: <i>interested <b>in</b></i> = interesado <b>en</b>. 🟡 <b>Different</b> → learn the block: <i>depend <b>on</b></i> (depender <b>de</b>). 🔴 <b>No preposition</b> in English → add nothing: <i>affect</i> the servers (afectar <b>a</b>).</li>
+          <li><b>in → on → at</b>, from big to small: <i><b>in</b> 1985, <b>in</b> March, <b>on</b> Monday, <b>at</b> 10</i>. On a website, a screen or a floor → <b>on</b>.</li>
+          <li>After any preposition, a verb goes in <b>-ing</b>: <i>interested in <b>learning</b></i>. And when you're not sure, <b>don't default to <i>to</i></b>.</li>
         </ol>
       </div>
 
-      <h3>1. Adjective + preposition</h3>
+      <h3>Step 1. The idea: two kinds of prepositions</h3>
       <table>
-        <thead><tr><th>Preposition</th><th>Adjectives</th><th>Example</th></tr></thead>
+        <thead><tr><th>Kind</th><th>Example</th><th>How to learn it</th></tr></thead>
         <tbody>
-          <tr><td><b>in</b></td><td>interested, involved, experienced</td><td><i>She's <b>interested in</b> cloud security.</i></td></tr>
-          <tr><td><b>at</b></td><td>good, bad, brilliant, terrible, surprised (also <i>by</i>)</td><td><i>He's <b>good at</b> explaining things.</i></td></tr>
-          <tr><td><b>of</b></td><td>afraid, aware, capable, fond, full, proud, tired, typical, jealous</td><td><i>Are you <b>aware of</b> the risks?</i> · <i>I'm <b>tired of</b> waiting.</i></td></tr>
-          <tr><td><b>for</b></td><td>responsible, famous, suitable, ready, late, grateful (for something)</td><td><i>Who is <b>responsible for</b> the backups?</i></td></tr>
-          <tr><td><b>about</b></td><td>worried, excited, sorry (about something), anxious, curious</td><td><i>I'm <b>worried about</b> the deadline.</i></td></tr>
-          <tr><td><b>with</b></td><td>happy / satisfied / pleased, bored, familiar, angry / annoyed (with someone), busy</td><td><i>Are you <b>familiar with</b> Terraform?</i></td></tr>
-          <tr><td><b>to</b></td><td>similar, married, kind, polite, used (= acostumbrado), addicted, related</td><td><i>The new version is <b>similar to</b> the old one.</i></td></tr>
-          <tr><td><b>from</b></td><td>different (also <i>to</i> in British English), absent, safe</td><td><i>This job is very <b>different from</b> my last one.</i></td></tr>
+          <tr><td><b>With a rule</b></td><td><i>at</i> 10 · <i>on</i> Monday · <i>in</i> 1985 · <i>in learning</i></td><td>Learn the rule (Steps 5 and 6)</td></tr>
+          <tr><td><b>Without a rule</b>: the preposition goes with a word</td><td><i>depend <b>on</b></i>, <i>good <b>at</b></i>, <i>a guide <b>to</b></i></td><td>Learn word + preposition as <b>one block</b>, like <i>worth the effort</i></td></tr>
         </tbody>
       </table>
-      <p><b>angry / annoyed <u>with</u> someone <u>about</u> something</b> · <b>sorry <u>about</u> something / sorry <u>for</u> doing something</b> · <b>good <u>at</u> maths</b> but <b>good <u>for</u> your health</b> and <b>good <u>to</u> / <u>with</u> people</b>.</p>
+      <p>For the second kind, nothing tells you that it's <i>depend <b>on</b></i> and not <i>depend <b>of</b></i>. But Spanish can help, <b>if you know when to trust it</b>. That's what Steps 2 to 4 do: they split the blocks into three groups.</p>
 
-      <h3>2. Verb + preposition</h3>
+      <h3>Step 2. 🟢 Same as Spanish: translate</h3>
+      <p>Here the Spanish preposition gives you the right one. Trust it.</p>
       <table>
-        <thead><tr><th>Preposition</th><th>Verbs</th><th>Example</th></tr></thead>
+        <thead><tr><th>Spanish</th><th>English</th><th>Blocks</th></tr></thead>
         <tbody>
-          <tr><td><b>on</b></td><td>depend, rely, concentrate, focus, insist, comment, spend (money on)</td><td><i>It <b>depends on</b> the budget.</i></td></tr>
-          <tr><td><b>in</b></td><td>believe, succeed, specialise, invest, result (= cause), participate</td><td><i>She <b>succeeded in</b> fixing it.</i></td></tr>
-          <tr><td><b>for</b></td><td>apply, ask, wait, pay, look, apologise (for something), blame (someone for)</td><td><i>I <b>applied for</b> the job.</i> · <i>Who's <b>paying for</b> dinner?</i></td></tr>
-          <tr><td><b>of</b></td><td>consist, think (opinion), approve, dream, accuse (someone of), remind (someone of)</td><td><i>The team <b>consists of</b> six people.</i></td></tr>
-          <tr><td><b>about</b></td><td>talk, think (consider), complain, worry, care, hear (news)</td><td><i>Users <b>complained about</b> the update.</i></td></tr>
-          <tr><td><b>to</b></td><td>listen, belong, reply, apologise (to someone), explain (something to someone), happen, object</td><td><i>Can you <b>explain</b> it <b>to</b> me?</i> (✗ <i>explain me</i>)</td></tr>
-          <tr><td><b>with</b></td><td>deal, cope, agree (with someone), provide (someone with), share</td><td><i>I <b>agree with</b> you.</i></td></tr>
-          <tr><td><b>from</b></td><td>suffer, recover, protect, prevent (someone from -ing), differ</td><td><i>The firewall <b>protects</b> us <b>from</b> attacks.</i></td></tr>
+          <tr><td><b>en</b></td><td><b>in</b></td><td>interested in · involved in · experienced in · believe in · participate in · invest in · specialise in · succeed in (tener éxito en) · experience in · interest in</td></tr>
+          <tr><td><b>de</b></td><td><b>of</b></td><td>tired of · full of · afraid of · capable of · proud of · jealous of · aware of (consciente de) · typical of · accuse someone of · think of (opinión: <i>¿qué piensas de…?</i>) · the cause of · a lack of · the advantage of</td></tr>
+          <tr><td><b>de</b> (origen, separación)</td><td><b>from</b></td><td>different from · suffer from · recover from · protect from · absent from · differ from</td></tr>
+          <tr><td><b>a</b></td><td><b>to</b></td><td>similar to · used to (acostumbrado a) · addicted to · belong to · reply to · happen to · object to · access to · an invitation to · an answer to · a solution to · the key to (la clave para) · damage to</td></tr>
+          <tr><td><b>con</b></td><td><b>with</b></td><td>agree with · angry with (someone) · satisfied / happy with · familiar with · busy with · deal with · cope with · share with · a problem with · a relationship with · contact with</td></tr>
+          <tr><td><b>por / para</b></td><td><b>for</b></td><td>famous for · grateful for · apologise for · blame someone for · sorry for (doing) · respect for · suitable for · ready for</td></tr>
+          <tr><td><b>sobre / de</b> (tema)</td><td><b>about</b></td><td>talk about · complain about (quejarse de) · hear about · curious about</td></tr>
+          <tr><td><b>entre</b></td><td><b>between</b></td><td>the difference between A and B · the link between</td></tr>
         </tbody>
       </table>
-      <p>⚠️ <b>No preposition</b> in English (but yes in Spanish): <b>discuss</b> the plan (✗ <i>discuss about</i>), <b>enter</b> the room (✗ <i>enter in</i>), <b>attend</b> a meeting (✗ <i>attend to</i>), <b>approach</b> the problem (✗ <i>approach to</i>), <b>reach</b> an agreement, <b>marry</b> someone (✗ <i>marry with</i>), <b>call / phone</b> someone, <b>answer</b> the email, <b>lack</b> experience.</p>
-      <p><b>arrive <u>in</u></b> a city / country · <b>arrive <u>at</u></b> a building, airport, station (✗ <i>arrive to</i>). <b>get <u>to</u></b> is the exception: <i>I got <b>to</b> the office at nine.</i></p>
 
-      <h3>3. Noun + preposition</h3>
+      <h3>Step 3. 🟡 Different from Spanish: learn the block</h3>
+      <p>Here Spanish <b>tricks you</b>. These are the ones to memorise, and the ones the exam loves. A few <b>meaning hints</b> help you remember them (hints, not rules):</p>
+      <table>
+        <thead><tr><th>Hint</th><th>Spanish → English</th></tr></thead>
+        <tbody>
+          <tr><td><b>on</b> = resting on something (apoyarse en algo)</td><td>depender <b>de</b> → depend <b>on</b> · contar con / fiarse <b>de</b> → rely <b>on</b> · concentrarse / centrarse <b>en</b> → concentrate / focus <b>on</b> · insistir <b>en</b> → insist <b>on</b> · gastar dinero <b>en</b> → spend money <b>on</b> · comentar algo → comment <b>on</b> · el efecto / impacto <b>en</b> → effect / impact <b>on</b> · consejo <b>sobre</b> → advice <b>on</b></td></tr>
+          <tr><td><b>at</b> = a skill (un punto concreto)</td><td>bueno / malo <b>en</b> → good / bad <b>at</b> · sorprendido <b>por</b> → surprised <b>at / by</b></td></tr>
+          <tr><td><b>about</b> = the topic in your head</td><td>pensar <b>en</b> → think <b>about</b> · preocupado <b>por</b> → worried <b>about</b> · ilusionado <b>con</b> → excited <b>about</b> · soñar <b>con</b> → dream <b>of / about</b></td></tr>
+          <tr><td><b>for</b> = looking for or asking for something you want. ⚠️ Spanish has <b>no</b> preposition here</td><td>pedir algo → ask <b>for</b> · esperar algo → wait <b>for</b> · pagar algo → pay <b>for</b> · buscar algo → look <b>for</b> · solicitar un trabajo → apply <b>for</b></td></tr>
+          <tr><td><b>for</b> (more)</td><td>responsable <b>de</b> → responsible <b>for</b> · la razón <b>de</b> → the reason <b>for</b> · la demanda / necesidad <b>de</b> → demand / need <b>for</b></td></tr>
+          <tr><td><b>in</b> = a change inside something</td><td>un aumento / cambio / caída <b>de</b> → an increase / change / fall <b>in</b> prices. But the <b>amount</b> takes <b>of</b>: <i>an increase <b>of</b> 10%</i></td></tr>
+          <tr><td><b>to</b> = the person or the destination</td><td>una guía <b>de</b> → a guide <b>to</b> Terraform · casado <b>con</b> → married <b>to</b> · relacionado <b>con</b> → related <b>to</b> · amable <b>con</b> → kind / polite <b>to</b> · disculparse <b>con</b> alguien → apologise <b>to</b> someone · escuchar algo → listen <b>to</b></td></tr>
+          <tr><td>others</td><td>consistir <b>en</b> → consist <b>of</b> · proporcionar algo <b>a</b> alguien → provide someone <b>with</b> something · impedir que → prevent someone <b>from</b> -ing · llegar <b>a</b> → arrive <b>in</b> (city, country) / <b>at</b> (building, airport), ✗ <i>arrive to</i>; but get <b>to</b> the office</td></tr>
+        </tbody>
+      </table>
+      <p>⚠️ <b>explain / describe / suggest / say</b> something <b>to</b> someone: <i>Can you explain it <b>to me</b>?</i> (✗ <i>explain me</i>). Spanish puts the person first (<i>me lo explicas</i>); English needs <b>to</b>.</p>
+
+      <h3>Step 4. 🔴 No preposition in English: add nothing</h3>
+      <p>The most dangerous group: Spanish has a preposition, so you want to add one. In English the verb takes the object <b>directly</b>.</p>
+      <table>
+        <thead><tr><th>Spanish</th><th>English ✅</th><th>✗ Don't say</th></tr></thead>
+        <tbody>
+          <tr><td>afectar <b>a</b> los servidores</td><td><b>affect</b> the servers</td><td>affect to</td></tr>
+          <tr><td>discutir <b>sobre</b> el plan</td><td><b>discuss</b> the plan</td><td>discuss about</td></tr>
+          <tr><td>entrar <b>en</b> la sala</td><td><b>enter</b> the room</td><td>enter in</td></tr>
+          <tr><td>asistir <b>a</b> una reunión</td><td><b>attend</b> a meeting</td><td>attend to</td></tr>
+          <tr><td>casarse <b>con</b> alguien</td><td><b>marry</b> someone (or <i>get married <b>to</b></i>)</td><td>marry with</td></tr>
+          <tr><td>llamar <b>a</b> alguien</td><td><b>call / phone</b> someone</td><td>call to</td></tr>
+          <tr><td>responder <b>a</b> un email</td><td><b>answer</b> an email (but <i>reply <b>to</b></i>)</td><td>answer to</td></tr>
+          <tr><td>contactar <b>con</b> soporte</td><td><b>contact</b> support</td><td>contact with</td></tr>
+          <tr><td>llegar <b>a</b> un acuerdo</td><td><b>reach</b> an agreement</td><td>reach to</td></tr>
+          <tr><td>abordar / acercarse <b>a</b> un problema</td><td><b>approach</b> the problem</td><td>approach to</td></tr>
+          <tr><td>carecer <b>de</b> experiencia</td><td><b>lack</b> experience (but <i>a lack <b>of</b></i>)</td><td>lack of (as a verb)</td></tr>
+          <tr><td>parecerse <b>a</b></td><td><b>resemble</b> someone</td><td>resemble to</td></tr>
+        </tbody>
+      </table>
+
+      <h3>Step 5. in / on / at: from big to small</h3>
+      <p><b>Time.</b> Think of a funnel: <b>in</b> for big periods, <b>on</b> for days, <b>at</b> for exact points.</p>
       <ul>
-        <li><b>in</b>: an increase / rise / fall / drop / change <b>in</b> prices · interest <b>in</b> · experience <b>in</b></li>
-        <li><b>of</b>: an increase <b>of</b> 10% (the amount) · a lack <b>of</b> · the cause <b>of</b> · advantage / disadvantage <b>of</b></li>
-        <li><b>for</b>: the reason <b>for</b> · demand <b>for</b> · a need <b>for</b> · respect <b>for</b> · an application <b>for</b></li>
-        <li><b>to</b>: a solution <b>to</b> · an answer <b>to</b> · a key <b>to</b> · access <b>to</b> · an invitation <b>to</b> · damage <b>to</b></li>
-        <li><b>with</b>: a problem <b>with</b> · a relationship <b>with</b> · contact <b>with</b></li>
-        <li><b>on</b>: an effect / impact / influence <b>on</b> · advice <b>on</b> · a tax <b>on</b></li>
-        <li><b>between</b>: the difference <b>between</b> A and B</li>
+        <li><b>in</b> + year, month, season, part of the day: <i>in 1985, in March, in winter, in the morning</i>.</li>
+        <li><b>on</b> + day or date: <i>on Monday, on 3 May, on Monday morning</i> (a specific day wins over <i>in the morning</i>).</li>
+        <li><b>at</b> + clock time and short moments: <i>at 10 o'clock, at night, at the weekend</i> (BrE), <i>at Christmas</i>.</li>
+        <li><b>Nothing</b> before <i>this / next / last / every</i>: <i>next Monday</i> (✗ <i>on next Monday</i>).</li>
+      </ul>
+      <p><b>Place.</b> The same funnel:</p>
+      <ul>
+        <li><b>in</b> = inside a space, a city, a country: <i>in the office, in Madrid</i>.</li>
+        <li><b>on</b> = on a surface or a line: <i>on the desk, on the second floor, on the screen</i>. ⚠️ <b>on the website, on the internet, on GitHub</b> (✗ <i>in the website</i>): a web page is a surface you look at.</li>
+        <li><b>at</b> = a point or an event: <i>at the station, at a conference, at home, at work</i>. <i>at the beach</i> (the place) / <i>on the beach</i> (on the sand).</li>
       </ul>
 
-      <h3>4. Prepositional phrases (fixed — learn them whole)</h3>
+      <h3>Step 6. Preposition + verb → -ing</h3>
+      <p>After any preposition, a verb goes in <b>-ing</b>: <i>interested in <b>learning</b></i>, <i>good at <b>explaining</b></i>, <i>thanks for <b>helping</b></i>, <i>There's no point in <b>waiting</b></i>. ✗ <i>in learn</i>, ✗ <i>to learn</i>.</p>
+      <p>⚠️ Careful with <b>to</b>: sometimes it's a preposition, and then it also takes -ing: <i>I'm used <b>to working</b> late</i>, <i>I look forward <b>to hearing</b> from you</i>, <i>I object <b>to paying</b></i>.</p>
+
+      <h3>Summary in three lines</h3>
+      <ol>
+        <li>Most prepositions have no rule: 🟢 same as Spanish → translate · 🟡 different → learn the block · 🔴 nothing in English → add nothing.</li>
+        <li><b>in → on → at</b>, from big to small (time and place). Websites and screens → <b>on</b>.</li>
+        <li>Preposition + verb → <b>-ing</b>. Not sure? Don't default to <i>to</i>.</li>
+      </ol>
+
+      <h3>Extra details: fixed phrases (learn them whole)</h3>
       <table>
         <thead><tr><th>Preposition</th><th>Phrases</th></tr></thead>
         <tbody>
           <tr><td><b>on</b></td><td>on purpose (a propósito) · on time (puntual) · on holiday · on business · on average · on behalf of · on the phone · on the whole · on fire · on sale</td></tr>
-          <tr><td><b>in</b></td><td>in time (a tiempo, con margen) · in advance · in charge of · in danger · in general · in public · in a hurry · in my opinion · in the end (al final, finalmente) · in fact · in common · in other words</td></tr>
+          <tr><td><b>in</b></td><td>in time (a tiempo, con margen) · in advance · in charge of · in danger · in general · in public · in a hurry · in my opinion · in the end (al final, finalmente) · in fact · in common · in other words · in their thousands (a miles)</td></tr>
           <tr><td><b>at</b></td><td>at risk · at the moment · at first · at least · at last · at the end of (al final de) · at once · at work · at short notice · at a loss</td></tr>
           <tr><td><b>by</b></td><td>by mistake · by accident / by chance · by email / by car · by hand · by heart (de memoria) · by far · by the way</td></tr>
           <tr><td><b>out of</b></td><td>out of date · out of order (averiado) · out of work · out of stock · out of control · out of reach</td></tr>
           <tr><td><b>under</b></td><td>under pressure · under control · under construction · under review</td></tr>
         </tbody>
       </table>
-      <p><b>on time</b> (at the planned time) ≠ <b>in time</b> (early enough, before it's too late) · <b>in the end</b> (finally, after a long process) ≠ <b>at the end of</b> (the last part of something).</p>
-
-      <h3>5. Time and place: in / on / at — the points that still fail at B2</h3>
-      <p><b>at</b> + clock time, night, the weekend (BrE), Christmas · <b>on</b> + days and dates (<i>on Monday, on 3 May, on Monday morning</i>) · <b>in</b> + months, years, seasons, parts of the day (<i>in the morning</i>).</p>
-      <p>No preposition before <b>this / next / last / every</b>: <i>I'll see you <b>next Monday</b></i> (✗ <i>on next Monday</i>).</p>
-      <p>Place: <b>at</b> a point or event (<i>at the station, at a conference, at home, at work</i>) · <b>in</b> a space or city (<i>in the office, in Madrid</i>) · <b>on</b> a surface or line (<i>on the screen, on the second floor, on the website</i>).</p>
-
-      <h3>6. Spanish speaker traps ⚠️</h3>
       <ul>
-        <li><i>depender <b>de</b></i> → depend <b>on</b> · <i>consistir <b>en</b></i> → consist <b>of</b> · <i>casarse <b>con</b></i> → marry / get married <b>to</b> · <i>soñar <b>con</b></i> → dream <b>of / about</b> · <i>pensar <b>en</b></i> → think <b>about / of</b>.</li>
-        <li><i>enfadado <b>con</b></i> → angry <b>with</b> (person) / <b>about</b> (thing) · <i>bueno <b>en</b></i> → good <b>at</b> · <i>interesado <b>en</b></i> → interested <b>in</b> ✓ (same!).</li>
-        <li><i>Me explicó…</i> → He explained <b>to me</b> (✗ <i>explained me</i>). Also <i>describe / suggest / say something <b>to</b> someone</i>.</li>
-        <li><i>pagar la cena</i> → pay <b>for</b> dinner · <i>esperar el autobús</i> → wait <b>for</b> the bus · <i>pedir ayuda</i> → ask <b>for</b> help · <i>buscar</i> → look <b>for</b>.</li>
-        <li><i>Discutir / entrar en / asistir a</i> → <b>discuss / enter / attend</b> + object, no preposition.</li>
-        <li>Preposition + verb → <b>-ing</b>: <i>I'm interested <b>in learning</b></i> (✗ <i>in learn</i> / ✗ <i>to learn</i>).</li>
+        <li><b>on time</b> (at the planned time) ≠ <b>in time</b> (early enough, before it's too late).</li>
+        <li><b>in the end</b> (finally, after a long process) ≠ <b>at the end of</b> (the last part of something).</li>
+        <li>One word, two prepositions: <b>angry with</b> someone <b>about</b> something · <b>sorry about</b> something / <b>sorry for</b> doing something · <b>good at</b> maths, <b>good for</b> your health, <b>good with</b> people · <b>think about</b> (consider) / <b>think of</b> (an idea, an opinion) · <b>different from</b> (also <i>to</i> in British English).</li>
       </ul>
+
+      <h3>Reference table: by preposition</h3>
+      <table>
+        <thead><tr><th>Preposition</th><th>Adjectives</th><th>Verbs</th><th>Nouns</th></tr></thead>
+        <tbody>
+          <tr><td><b>in</b></td><td>interested, involved, experienced</td><td>believe, succeed, specialise, invest, participate, result (= cause)</td><td>an increase / rise / fall / change in · interest in · experience in</td></tr>
+          <tr><td><b>at</b></td><td>good, bad, brilliant, terrible, surprised (also <i>by</i>)</td><td>arrive (building) · look at</td><td>—</td></tr>
+          <tr><td><b>on</b></td><td>keen</td><td>depend, rely, concentrate, focus, insist, comment, spend (money on)</td><td>an effect / impact / influence on · advice on · a tax on</td></tr>
+          <tr><td><b>of</b></td><td>afraid, aware, capable, fond, full, proud, tired, typical, jealous</td><td>consist, think (opinion), approve, dream, accuse (someone of), remind (someone of)</td><td>a lack of · the cause of · an increase of 10% · the advantage of</td></tr>
+          <tr><td><b>for</b></td><td>responsible, famous, suitable, ready, grateful (for something)</td><td>apply, ask, wait, pay, look, apologise (for something), blame (someone for)</td><td>the reason for · demand for · a need for · respect for · an application for</td></tr>
+          <tr><td><b>about</b></td><td>worried, excited, sorry (about something), anxious, curious</td><td>talk, think (consider), complain, worry, care, hear (news)</td><td>—</td></tr>
+          <tr><td><b>with</b></td><td>happy / satisfied / pleased, bored, familiar, angry / annoyed (with someone), busy</td><td>deal, cope, agree (with someone), provide (someone with), share</td><td>a problem with · a relationship with · contact with</td></tr>
+          <tr><td><b>to</b></td><td>similar, married, kind, polite, used (= acostumbrado), addicted, related</td><td>listen, belong, reply, apologise (to someone), explain (something to someone), happen, object</td><td>a solution / answer / key to · access to · an invitation to · damage to · a guide to</td></tr>
+          <tr><td><b>from</b></td><td>different, absent, safe</td><td>suffer, recover, protect, prevent (someone from -ing), differ</td><td>—</td></tr>
+          <tr><td><b>between</b></td><td>—</td><td>choose, distinguish</td><td>the difference / link between A and B</td></tr>
+        </tbody>
+      </table>
 
       <h3>Useful in Part 4 transformations</h3>
       <p><i>I didn't break it intentionally. (PURPOSE)</i> → I didn't break it <b>on purpose</b>.</p>

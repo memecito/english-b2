@@ -148,7 +148,8 @@ Study guides about **your own mistakes**, written to be uploaded as NotebookLM s
 - `notebooklm/theory-<topic>-es-en.md`: **bilingual theory** (each section in English, then in
   Spanish), written as prose for a **podcast**: big idea → steps → summary → extra details → Part 4
   → short work dialogue → practice with answers. So far: `theory-no-point-worth-es-en.md`
-  and `theory-prepositions-es-en.md` (2026-12-09).
+  and `theory-prepositions-es-en.md` (2026-12-09), `theory-at-on-in-es-en.md` (2026-12-17, only at / on / in,
+  with the mistakes of the 2026-12-17 test).
 
 Use **one notebook per file** (or untick the other sources). Otherwise the video mixes both parts.
 
@@ -205,18 +206,21 @@ Keep the text short, one idea per slide. Keep the Spanish glosses from the docum
 
 ```
 Make a study deck from this document for a Spanish-speaking B1-B2 learner preparing B2 First.
-1 slide: the big idea (no rule: learn the word with its preposition as one block).
-1 slide: the three kinds of mistake (wrong / extra / missing preposition), one example each.
-2 slides: at / on / in for place and for time, as a simple picture (point, surface, inside),
-plus "next Monday" and "arrive in / at".
-3 slides: verb + preposition, one slide per group (different from Spanish / no preposition in
-English / English needs one), wrong version crossed out next to the right one.
-1 slide: adjective + preposition. 1 slide: noun + preposition.
+1 slide: the big idea (two kinds: with a rule / without a rule, learn the word with its
+preposition as one block; don't default to "to").
+1 slide: the three groups compared with Spanish (🟢 same → translate, 🟡 different → learn the
+block, 🔴 no preposition in English → add nothing), one example each.
+1 slide: group 🟢, one table Spanish preposition → English preposition.
+2 slides: group 🟡, organised by the meaning hints (on, at, about, for, in, to), wrong version
+crossed out next to the right one.
+1 slide: group 🔴, wrong version crossed out next to the right one.
+1 slide: at / on / in as a funnel from big to small (time and place), plus "next Monday" and
+"on the website".
 1 slide: fixed phrases, with the confusing pairs side by side (on time / in time,
 in the end / at the end of).
 1 slide: preposition + -ing.
 1 slide: the summary in three lines.
-2 slides: "My real mistakes" table (wrong → correct → kind of mistake), 5 rows per slide.
+4 slides: "My real mistakes" table (wrong → correct → kind of mistake), 5 rows per slide.
 4 slides: one Part 4 transformation per slide, gap empty, then 1 slide with the answers.
 8 slides: one practice sentence per slide (Spanish only), then 1 final slide with all the answers.
 Keep the text short, one idea per slide. Keep the Spanish glosses from the document in brackets.

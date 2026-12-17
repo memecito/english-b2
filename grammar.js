@@ -779,7 +779,7 @@ const GRAMMAR = {
     ]
   },
   "prepositions": {
-    title: "Dependent prepositions & prepositional phrases",
+    title: "Prepositions: same as Spanish, different, or none",
     emoji: "📍",
     topicId: "prepositions",
     items: [
@@ -832,7 +832,18 @@ const GRAMMAR = {
       { id: "pp42", text: "I'm interested ___ learning Kubernetes. (preposición + -ing)", answers: ["in"] },
       // practice test 2026-12-04 (Part 2): fixed phrases
       { id: "pp43", text: "The new fibre link ___ Madrid and Lisbon has halved the latency.", answers: ["between"] },
-      { id: "pp44", text: "After the launch, new users signed up ___ their thousands. (a miles)", answers: ["in"] }
+      { id: "pp44", text: "After the launch, new users signed up ___ their thousands. (a miles)", answers: ["in"] },
+      // test en frío del 2026-12-17 y registro de correcciones del usuario
+      { id: "pp45", text: "Let's think ___ other options before we decide. (pensar en)", answers: ["about", "of"] },
+      { id: "pp46", text: "This is a really good guide ___ Terraform. (guía de)", answers: ["to"] },
+      { id: "pp47", text: "I found the release notes ___ the company website.", answers: ["on"] },
+      { id: "pp48", text: "She's applying ___ a job at a space agency. (solicitar)", answers: ["for"] },
+      { id: "pp49", text: "The first version of Linux was released ___ 1991.", answers: ["in"] },
+      { id: "pp50", text: "The outage didn't affect ___ old servers. (afectar a — ⚠️ sin preposición)", answers: ["the"] },
+      { id: "pp51", text: "Could you ask the admin ___ the other variables? (pedir)", answers: ["for"] },
+      { id: "pp52", text: "I'll push the fix ___ the repository tonight.", answers: ["to"] },
+      { id: "pp53", text: "We need to contact ___ vendor today. (contactar con — ⚠️ sin preposición)", answers: ["the"] },
+      { id: "pp54", text: "I'm tired ___ fixing the same bug every week.", answers: ["of"] }
     ]
   },
   "no-point-worth": {

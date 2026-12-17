@@ -7,153 +7,177 @@ The examples are about work and technology. Section 9 has **my real mistakes**.
 
 ---
 
-## 1. The big idea: there is no rule, so learn blocks
+## 1. The big idea: two kinds of prepositions
 
-**English.** Prepositions are the small words *in, on, at, of, for, to, with, about, from*.
-Most of the time **there is no rule** that tells you which one to use, and Spanish often gives
-you the wrong one: *depender **de*** → *depend **on***. So the method is simple: **never learn a
-word alone; learn it together with its preposition, as one block.** Not *depend*, but
-***depend on***. Not *interested*, but ***interested in***.
+**English.** Prepositions are the small words *in, on, at, of, for, to, with, about, from*. There
+are two kinds:
 
-There are only **three kinds of mistake**, and it helps to know them:
+- **With a rule:** time and place (*in 1985, on Friday, at 6 pm*) and a verb after a preposition
+  (*interested in **learning***). Learn the rule.
+- **Without a rule:** the preposition is glued to a word: *depend **on**, good **at**, a guide
+  **to***. Nothing tells you why it's *depend on* and not *depend of*. Learn the word and its
+  preposition **as one block**, like *worth the effort*.
 
-1. **The wrong preposition:** *think **in*** → *think **about***.
-2. **An extra preposition** that Spanish has and English doesn't: *discuss **about** the plan* →
-   *discuss the plan*.
-3. **A missing preposition** that English needs and Spanish doesn't: *ask **him** the logs* →
-   *ask him **for** the logs*.
+For the second kind, Spanish can help, **but only sometimes**. The trick is to know when. So we
+split the blocks into three groups:
+
+- 🟢 **Same as Spanish:** translate. *interested **in*** = interesado **en**.
+- 🟡 **Different from Spanish:** Spanish tricks you; learn the block. *depend **on*** (depender
+  **de**).
+- 🔴 **No preposition in English:** add nothing. *affect the servers* (afectar **a** los
+  servidores).
+
+⚠️ When you're not sure, **don't default to *to***. In my cold test I used *to* five times when
+I didn't know, and it was wrong all five times.
 
 **Español.** Las preposiciones son las palabras pequeñas *in, on, at, of, for, to, with, about,
-from*. Casi nunca hay una regla que diga cuál usar, y el español muchas veces te da la
-equivocada: *depender **de*** → *depend **on***. Por eso el método es sencillo: **nunca aprendas
-una palabra sola; apréndela junto con su preposición, como un bloque.** No *depend*, sino
-***depend on***.
+from*. Hay dos tipos:
 
-Solo hay **tres tipos de error**:
+- **Con regla:** tiempo y lugar (*in 1985, on Friday, at 6 pm*) y un verbo después de una
+  preposición (*interested in **learning***). Se aprende la regla.
+- **Sin regla:** la preposición va pegada a una palabra: *depend **on**, good **at**, a guide
+  **to***. Nada te dice por qué es *depend on* y no *depend of*. Se aprende la palabra con su
+  preposición **como un bloque**, igual que *worth the effort*.
 
-1. **La preposición equivocada:** *think in* → *think **about*** (pensar en).
-2. **Una preposición de más**, que el español tiene y el inglés no: *discuss about the plan* →
-   *discuss the plan* (discutir el plan).
-3. **Una preposición que falta**, que el inglés necesita y el español no: *ask him the logs* →
-   *ask him **for** the logs* (pedirle los logs).
+Para el segundo tipo el español te ayuda, **pero solo a veces**. El truco es saber cuándo. Por
+eso separamos los bloques en tres grupos:
 
----
+- 🟢 **Igual que en español:** traduce. *interested **in*** = interesado **en**.
+- 🟡 **Distinta del español:** el español te engaña; memoriza el bloque. *depend **on***
+  (depender **de**).
+- 🔴 **Sin preposición en inglés:** no añadas nada. *affect the servers* (afectar **a** los
+  servidores).
 
-## 2. Step 1: place and time — at, on, in
-
-**English.** For place and time there *is* a logic. Think of three shapes:
-
-- **at = a point.** A specific place or moment: *at the station, at the airport, at work, at
-  home, at a conference, at 5 o'clock, at night, at the weekend.*
-- **on = a surface or a line.** *On the screen, on the second floor, on the website, on the
-  beach* (on the sand). For time: **days and dates**: *on Monday, on 3 May, on Monday morning.*
-- **in = inside a space.** *In the office, in the room, in Madrid, in Spain.* For time: **months,
-  years, seasons and parts of the day**: *in May, in 2027, in winter, in the morning.*
-
-Two details that fail at B2:
-
-- **No preposition** before *this, next, last, every*: *I'll see you **next Monday*** (not
-  *on next Monday*).
-- **arrive in** a city or country, **arrive at** a building, airport or station. Never
-  *arrive to*. But **get to** is fine: *I got to the office at nine.*
-
-**Español.** Para lugar y tiempo **sí** hay una lógica. Piensa en tres formas:
-
-- **at = un punto.** Un sitio o momento concreto: *at the station* (en la estación), *at work*
-  (en el trabajo), *at 5 o'clock* (a las 5).
-- **on = una superficie o una línea.** *On the screen* (en la pantalla), *on the website* (en la
-  web), *on the beach* (en la playa, sobre la arena). En tiempo: **días y fechas**: *on Monday*.
-- **in = dentro de un espacio.** *In the office* (en la oficina), *in Madrid*. En tiempo:
-  **meses, años, estaciones y partes del día**: *in May, in 2027, in the morning*.
-
-Dos detalles que fallan en B2: **sin preposición** delante de *this, next, last, every* (*next
-Monday*, no *on next Monday*). Y **arrive in** una ciudad o país, **arrive at** un edificio o
-aeropuerto; nunca *arrive to*.
-
-⚠️ **The beach / La playa.** *I was **in** the beach* is wrong. Say *I was **at** the beach*
-(the place) or *I was **on** the beach* (on the sand). → *I was in the beach* está mal: se dice
-*at the beach* (el lugar) u *on the beach* (sobre la arena).
+⚠️ Cuando no sepas cuál es, **no pongas *to* por defecto**. En mi test en frío puse *to* cinco
+veces cuando dudaba, y las cinco estaban mal.
 
 ---
 
-## 3. Step 2: verb + preposition
+## 2. Group 1 🟢: same as Spanish — translate
 
-**English.** This is where Spanish causes the most trouble. Learn these in three groups.
+**English.** Here the Spanish preposition gives you the right one. Trust it.
 
-**a) A different preposition from Spanish:**
+- **en → in:** *interested in, involved in, experienced in, believe in, participate in, invest
+  in, specialise in, succeed in*
+- **de → of:** *tired of, full of, afraid of, capable of, proud of, jealous of, aware of, typical
+  of, accuse someone of, think of* (an opinion: *What do you think of it?*), *the cause of, a lack
+  of*
+- **de (origin, separation) → from:** *different from, suffer from, recover from, protect from,
+  absent from*
+- **a → to:** *similar to, used to* (acostumbrado a), *addicted to, belong to, reply to, happen to,
+  object to, access to, an invitation to, an answer to, a solution to, the key to*
+- **con → with:** *agree with, angry with* (someone), *satisfied with, familiar with, busy with,
+  deal with, cope with, share with, a problem with, a relationship with*
+- **por / para → for:** *famous for, grateful for, apologise for, blame someone for, ready for,
+  suitable for, respect for*
+- **sobre → about:** *talk about, complain about, hear about*
+- **entre → between:** *the difference between A and B*
 
-- *depend **on*** (depender de) · *rely **on*** (contar con)
-- *think **about / of*** (pensar en) · *dream **of / about*** (soñar con)
-- *consist **of*** (consistir en) · *specialise **in*** (especializarse en)
-- *get married **to*** / *marry someone* (casarse con)
-- *protect **from*** (proteger de) · *agree **with** someone* (estar de acuerdo con)
+**Español.** Aquí la preposición española te da la correcta: fíate de ella. **en → in**
+(*interested in*, interesado en), **de → of** (*tired of*, cansado de; *proud of*, orgulloso
+de), **de → from** cuando es origen o separación (*different from*, distinto de; *suffer from*,
+sufrir de), **a → to** (*similar to*, parecido a; *access to*, acceso a), **con → with** (*agree
+with*, estar de acuerdo con; *a problem with*, un problema con), **por / para → for** (*famous
+for*, famoso por; *ready for*, listo para) y **entre → between**.
 
-**b) Spanish has a preposition, English has none:**
-
-- *discuss the plan* (discutir **sobre** el plan) — never *discuss about*
-- *enter the room* (entrar **en** la sala) — never *enter in*
-- *attend a meeting* (asistir **a** una reunión) — never *attend to*
-- *answer the email* (contestar **al** correo) · *marry someone* (casarse **con** alguien)
-- *call / phone someone* (llamar **a** alguien) · *lack experience* (carecer **de** experiencia)
-
-**c) English needs a preposition, Spanish doesn't:**
-
-- *ask **for** something* (pedir algo): *I asked him **for** the logs.* ⚠️ one of my most
-  repeated mistakes
-- *wait **for** the bus* (esperar el autobús) · *look **for** a job* (buscar trabajo)
-- *pay **for** dinner* (pagar la cena) · *listen **to** music* (escuchar música)
-- *explain something **to** someone* (explicarle algo a alguien): *Can you explain it **to** me?*
-  — never *explain me*
-- *respond **to** an invitation* (responder una invitación) · *push **to** the repository*
-
-**Español.** Aquí es donde el español da más problemas. Apréndelos en tres grupos: **a)** los que
-llevan una preposición distinta (*depend on, think about, consist of*); **b)** los que en español
-llevan preposición y en inglés no (*discuss, enter, attend, answer, marry*); y **c)** los que en
-inglés necesitan una preposición y en español no (*ask for, wait for, look for, pay for, listen
-to, explain to*). El grupo c es donde más fallo: **pedir algo a alguien es *ask someone for
-something***.
+En mi test fallé dos de este grupo: *interested **for*** y *tired **to***. Si hubiera traducido,
+habría acertado. Aquí el problema no es el español, sino el *to* por defecto.
 
 ---
 
-## 4. Step 3: adjective + preposition
+## 3. Group 2 🟡: different from Spanish — learn the block
 
-**English.** The same idea: learn the adjective with its preposition.
+**English.** Here Spanish tricks you. These are the ones to memorise, and the ones the exam loves.
+Some **meaning hints** help you remember them. They are hints, not rules.
 
-- *interested **in*** (interesado en — the same as Spanish!) · *experienced **in***
-- *good **at*** (bueno en, se me da bien) · *bad **at*** · *surprised **at / by***
-- *aware **of*** (consciente de) · *tired **of*** (harto de) · *proud **of*** · *afraid **of***
-- *responsible **for*** (responsable de) · *ready **for*** · *famous **for***
-- *worried **about*** (preocupado por) · *excited **about***
-- *familiar **with*** (familiarizado con) · *happy / satisfied **with*** · *busy **with***
-- *similar **to*** (parecido a) · *used **to*** (acostumbrado a) · *married **to***
-- *different **from*** (distinto de; *different to* is also British English)
+- **on = resting on something:** *depend **on*** (depender de) · *rely **on*** (contar con, fiarse
+  de) · *focus / concentrate **on*** (centrarse en) · *insist **on*** (insistir en) · *spend money
+  **on*** (gastar dinero en) · *comment **on*** (comentar algo) · *an effect / impact **on*** (un
+  impacto en) · *advice **on*** (consejo sobre)
+- **at = a skill:** *good **at*** (bueno en, se me da bien) · *bad **at*** · *surprised **at /
+  by*** (sorprendido por)
+- **about = the topic in your head:** *think **about*** (pensar en) · *worried **about***
+  (preocupado por) · *excited **about*** (ilusionado con) · *dream **of / about*** (soñar con)
+- **for = looking for or asking for something you want.** ⚠️ Spanish has **no** preposition here:
+  *ask **for*** (pedir algo) · *wait **for*** (esperar algo) · *pay **for*** (pagar algo) · *look
+  **for*** (buscar algo) · *apply **for*** (solicitar un trabajo). Also *responsible **for***
+  (responsable de), *the reason **for*** (la razón de), *a need / demand **for*** (la necesidad de)
+- **in = a change inside something:** *an increase / a change / a fall **in** prices* (un aumento
+  de precios). But the amount takes *of*: *an increase **of** 10%*.
+- **to = the person or the destination:** *a guide **to*** (una guía de) · *married **to***
+  (casado con) · *related **to*** (relacionado con) · *kind / polite **to*** (amable con) ·
+  *apologise **to** someone* (disculparse con alguien) · *listen **to*** (escuchar algo) · *push
+  **to** the repository*
+- **Others:** *consist **of*** (consistir en) · *provide someone **with** something* (proporcionar
+  algo a alguien) · *prevent someone **from** -ing* (impedir que) · *arrive **in*** a city, *arrive
+  **at*** a building (llegar a; never *arrive to*), but *get **to** the office*
 
-**Español.** La misma idea: aprende el adjetivo con su preposición. Los más útiles: *interested
-in* (igual que en español), *good at* (bueno en), *aware of* (consciente de), *responsible for*
-(responsable de), *worried about* (preocupado por), *familiar with* (familiarizado con) y
-*similar to* (parecido a).
+⚠️ *explain / describe / suggest / say* something **to** someone: *Can you explain it **to me**?*
+(never *explain me*). Spanish puts the person first (*me lo explicas*); English needs *to*. And
+*explain it **for** me* means something else: explain it **in my place**.
+
+**Español.** Aquí el español te engaña: son los que hay que memorizar, y los que más salen en el
+examen. Las pistas de significado ayudan a recordarlos (son pistas, no reglas):
+
+- **on** = apoyarse en algo: depender **de** → *depend **on***; fiarse **de** → *rely **on***;
+  centrarse **en** → *focus **on***; impacto **en** → *impact **on***.
+- **at** = una habilidad: bueno **en** → *good **at***.
+- **about** = el tema en tu cabeza: pensar **en** → *think **about***; preocupado **por** →
+  *worried **about***.
+- **for** = buscar o pedir algo que quieres. En español **no** hay preposición: pedir algo → *ask
+  **for***; esperar el autobús → *wait **for** the bus*; buscar trabajo → *look **for** a job*;
+  solicitar un trabajo → *apply **for** a job*. También responsable **de** → *responsible
+  **for***.
+- **in** = un cambio dentro de algo: un aumento **de** precios → *an increase **in** prices*.
+- **to** = la persona o el destino: una guía **de** → *a guide **to***; casado **con** → *married
+  **to***; explicarle algo a alguien → *explain something **to** someone*.
 
 ---
 
-## 5. Step 4: noun + preposition
+## 4. Group 3 🔴: no preposition in English — add nothing
 
-**English.**
+**English.** The most dangerous group. Spanish has a preposition, so you want to add one. In
+English the verb takes the object **directly**.
 
-- *an increase / a rise / a fall **in** prices* (an increase **in** something) — but *an increase
-  **of** 10%* (the amount)
-- *the reason **for*** (la razón de) · *a need **for*** · *demand **for***
-- *a solution **to*** (la solución a) · *an answer **to*** · *access **to*** · *a guide **to***
-- *an impact / effect **on*** (un impacto en) · *advice **on***
-- *a problem **with*** (un problema con)
-- *the difference **between** A and B* (la diferencia entre A y B)
+- *affect the servers* (afectar **a**) — never *affect to*
+- *discuss the plan* (discutir **sobre**) — never *discuss about*
+- *enter the room* (entrar **en**) — never *enter in*
+- *attend a meeting* (asistir **a**) — never *attend to*
+- *marry someone* (casarse **con**) — never *marry with*; or *get married **to***
+- *call / phone someone* (llamar **a**) — never *call to*
+- *answer the email* (responder **a**) — but *reply **to** the email*
+- *contact support* (contactar **con**) — never *contact with*
+- *reach an agreement* (llegar **a** un acuerdo) · *approach the problem* (abordar el problema)
+- *lack experience* (carecer **de**) — but the noun is *a lack **of***
+- *resemble someone* (parecerse **a**)
 
-**Español.** Igual con los sustantivos. Ojo con *the reason **for*** (la razón **de**), *a
-solution **to*** (la solución **a**, no *of*), *an impact **on*** (un impacto **en**) y *a guide
-**to** npm* (una guía **de** npm: en inglés es *to*).
+**Español.** El grupo más peligroso: el español lleva preposición y te pide añadirla, pero en
+inglés el verbo va directo. *Affect* (afectar **a**), *discuss* (discutir **sobre**), *enter*
+(entrar **en**), *attend* (asistir **a**), *marry* (casarse **con**), *call* (llamar **a**) y
+*contact* (contactar **con**) no llevan nada. *Affect to* lo he fallado dos veces.
+
+> **Strategy / Estrategia.** Group 1 is the normal case. Groups 2 and 3 are the short lists to
+> memorise. If a word is on those lists, be careful; if not, translate.
+> El grupo 1 es lo normal. Los grupos 2 y 3 son las listas cortas que hay que memorizar. Si una
+> palabra está en ellas, cuidado; si no, traduce.
 
 ---
 
-## 6. Step 5: fixed phrases — learn them whole
+## 5. Time and place: at, on, in
+
+**English.** Here there is a rule: a funnel from big to small. **in** = years, months, parts of
+the day, cities, inside a space · **on** = days and dates, surfaces, floors, screens and websites
+· **at** = clock times, points and events. Nothing before *next, last, this, every*. The full
+explanation is in the separate file `theory-at-on-in-es-en.md`.
+
+**Español.** Aquí sí hay regla: un embudo de lo grande a lo pequeño. **in** = años, meses, partes
+del día, ciudades, dentro de un espacio · **on** = días y fechas, superficies, plantas, pantallas
+y webs · **at** = horas, puntos y eventos. Nada delante de *next, last, this, every*. La
+explicación completa está en el fichero aparte `theory-at-on-in-es-en.md`.
+
+---
+
+## 6. Fixed phrases — learn them whole
 
 **English.** These are expressions you can't build with logic. Learn them as one piece.
 
@@ -180,9 +204,14 @@ the end* (finalmente) frente a *at the end of* (al final de algo).
 *Never push **without testing***, *I apologise **for sending** the wrong file.* Spanish uses the
 infinitive here (*sin probar, interesado en aprender*), so be careful.
 
+⚠️ Sometimes *to* is a preposition, and then it also takes -ing: *I'm used **to working** late*,
+*I look forward **to seeing** you*. If you can put a noun after *to* (*look forward to **the
+meeting***), it's a preposition.
+
 **Español.** Cualquier verbo después de una preposición va en **-ing**: *interested in
 learning* (interesado en aprender), *without testing* (sin probar). El español usa infinitivo,
-así que cuidado.
+así que cuidado. A veces *to* es una preposición y también va con -ing: *I look forward to
+**seeing** you* (tengo ganas de verte). Si detrás de *to* cabe un sustantivo, es una preposición.
 
 ---
 
@@ -190,17 +219,17 @@ así que cuidado.
 
 **English.**
 
-1. **Learn blocks**, not words: *depend on, interested in, ask for*.
-2. **Place and time:** *at* = a point, *on* = a surface or a day, *in* = inside, a month or a year.
-3. Watch the three traps: **wrong** preposition, **extra** preposition, **missing** preposition.
+1. Most prepositions have no rule: 🟢 same as Spanish → translate · 🟡 different → learn the
+   block · 🔴 nothing in English → add nothing.
+2. **in → on → at**, from big to small (time and place). Websites and screens → **on**.
+3. Preposition + verb → **-ing**. Not sure? Don't default to *to*.
 
 **Español.**
 
-1. **Aprende bloques**, no palabras: *depend on, interested in, ask for*.
-2. **Lugar y tiempo:** *at* = un punto, *on* = una superficie o un día, *in* = dentro, un mes o
-   un año.
-3. Vigila las tres trampas: preposición **equivocada**, preposición **de más**, preposición que
-   **falta**.
+1. La mayoría no tiene regla: 🟢 igual que en español → traduce · 🟡 distinta → memoriza el
+   bloque · 🔴 sin preposición en inglés → no añadas nada.
+2. **in → on → at**, de lo grande a lo pequeño (tiempo y lugar). Webs y pantallas → **on**.
+3. Preposición + verbo → **-ing**. ¿No estás seguro? No pongas *to* por defecto.
 
 ---
 
@@ -221,6 +250,16 @@ Estos son errores reales de mis textos, de mis clases de inglés y de un examen 
 | start **by** relative clauses | start **with** relative clauses | wrong (*start with*) |
 | a guide **of** npm | a guide **to** npm | noun + *to* |
 | respond an invitation | respond **to** an invitation | missing (*respond to*) |
+| the config doesn't affect **to** the servers | the config doesn't affect the servers | 🔴 extra (*affect*) — twice |
+| think **to** other options | think **about** other options | 🟡 (*pensar en*) |
+| depends **for** / **of** the budget | depends **on** the budget | 🟡 (*depender de*) — twice |
+| applying **to** a job | applying **for** a job | 🟡 (*solicitar*) |
+| interested **for** learning | interested **in** learning | 🟢 (*interesado en*) |
+| good **to** debugging | good **at** debugging | 🟡 (*bueno en*) |
+| responsible **in** production | responsible **for** production | 🟡 (*responsable de*) |
+| tired **to** fixing | tired **of** fixing | 🟢 (*cansado de*) |
+| an increase **at** the number | an increase **in** the number | 🟡 (*aumento de*) |
+| explain the error **for** me | explain the error **to** me | 🟡 (*explicar a alguien*) |
 
 ---
 
