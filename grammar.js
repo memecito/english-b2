@@ -1007,5 +1007,42 @@ const GRAMMAR = {
       { id: "vl73", text: "I had trouble ___ (connect) to the VPN.", answers: ["connecting"] },
       { id: "vl74", text: "Their decision ___ (close) the office surprised everyone.", answers: ["to close"] }
     ]
+  },
+  "past-modals": {
+    title: "Past modals: modal + have + participle (must have, should have, could have…)",
+    emoji: "🕰️",
+    topicId: "past-modals",
+    items: [
+      { id: "pm1", text: "The lights are off. They ___ (go) home. (seguro que)", answers: ["must have gone"] },
+      { id: "pm2", text: "Tom ___ (steal) the laptop: he was with me all evening. (imposible)", answers: ["can't have stolen", "couldn't have stolen", "cannot have stolen"] },
+      { id: "pm3", text: "I don't know why she isn't here. She ___ (miss) the bus. (puede que)", answers: ["might have missed", "may have missed", "could have missed"] },
+      { id: "pm4", text: "They ___ (not / receive) the invoice yet: the post is slow this week. (puede que no)", answers: ["might not have received", "may not have received"] },
+      { id: "pm5", text: "You ___ (tell) me about the meeting! I waited for an hour. (deberías haber)", answers: ["should have told", "ought to have told"] },
+      { id: "pm6", text: "We ___ (not / deploy) on Friday. Now we're working all weekend. (no deberíamos haber)", answers: ["shouldn't have deployed", "should not have deployed", "ought not to have deployed"] },
+      { id: "pm7", text: "I ___ (finish) earlier, but I helped a colleague with a bug. (podría haber)", answers: ["could have finished"] },
+      { id: "pm8", text: "You ___ (buy) a new cable: I had a spare one. (lo compraste y no hacía falta)", answers: ["needn't have bought", "need not have bought"] },
+      { id: "pm9", text: "We ___ (wait) long: the bus came after two minutes. (no hizo falta esperar)", answers: ["didn't need to wait", "did not need to wait", "didn't have to wait", "did not have to wait"] },
+      { id: "pm10", text: "Yesterday I ___ (work) until ten because of the outage. (obligación en el pasado)", answers: ["had to work"] },
+      { id: "pm11", text: "The parcel was sent on Monday. It ___ (arrive) by now. (lo normal es que ya)", answers: ["should have arrived", "ought to have arrived"] },
+      { id: "pm12", text: "You ___ (warn) me that the server was down! (reproche: podrías haber)", answers: ["could have warned", "might have warned"] },
+      { id: "pm13", text: "If we had tested it, we ___ (find) the bug. (habríamos)", answers: ["would have found"] },
+      { id: "pm14", text: "She ___ have forgotten the password: she wrote it down. (no puede ser que)", answers: ["can't", "couldn't", "cannot"] },
+      { id: "pm15", text: "Everyone ___ have been tired after the release. (seguro que)", answers: ["must"] },
+      { id: "pm16", text: "We should ___ tested it before the demo. (⚠️ nunca «of»)", answers: ["have"] },
+      { id: "pm17", text: "Nobody answered. They ___ have been in a meeting, but I'm not sure. (puede que)", answers: ["might", "may", "could"] },
+      { id: "pm18", text: "He ___ (be) at the office yesterday: it was closed for the holiday. (imposible)", answers: ["can't have been", "couldn't have been", "cannot have been"] },
+      { id: "pm19", text: "Where's my phone? I ___ (leave) it in the meeting room. (quizá)", answers: ["might have left", "may have left", "could have left"] },
+      { id: "pm20", text: "Be careful! You ___ (break) the screen. (casi pasa)", answers: ["could have broken", "might have broken"] },
+      { id: "pm21", text: "Part 4 — I'm sure Laura sent the report. (MUST) → Laura ___ the report.", answers: ["must have sent"] },
+      { id: "pm22", text: "Part 4 — It's impossible that he wrote this code. (CAN'T) → He ___ this code.", answers: ["can't have written", "cannot have written"] },
+      { id: "pm23", text: "Part 4 — Perhaps the client didn't read our email. (MAY) → The client ___ our email.", answers: ["may not have read"] },
+      { id: "pm24", text: "Part 4 — It was wrong of you to share the password. (SHOULDN'T) → You ___ the password.", answers: ["shouldn't have shared"] },
+      { id: "pm25", text: "Part 4 — It wasn't necessary to print the slides, but I did. (NEEDN'T) → I ___ the slides.", answers: ["needn't have printed"] },
+      { id: "pm26", text: "Part 4 — It was necessary for us to cancel the launch. (HAD) → We ___ the launch.", answers: ["had to cancel"] },
+      { id: "pm27", text: "Part 4 — I was able to help him, but he didn't ask me. (COULD) → I ___ him, but he didn't ask me.", answers: ["could have helped"] },
+      { id: "pm28", text: "Part 4 — Why didn't you tell me about the change? (OUGHT) → You ___ me about the change.", answers: ["ought to have told"] },
+      { id: "pm29", text: "Part 4 — It's possible that the update caused the error. (MIGHT) → The update ___ the error.", answers: ["might have caused"] },
+      { id: "pm30", text: "Part 4 — I expected the parcel to arrive yesterday. (SHOULD) → The parcel ___ yesterday.", answers: ["should have arrived"] }
+    ]
   }
 };

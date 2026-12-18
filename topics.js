@@ -785,6 +785,7 @@ const TOPICS = [
          Ability not used: <b>could have + participle</b> — <i>I <b>could have explained</b> it, but I didn't have time.</i></p>
 
       <h3>5. Advice and criticism</h3>
+      <p class="hint">🕰️ All the "modal + have + participle" forms together (deduction, criticism, could have, needn't have, had to): see <b>Past modals</b>.</p>
       <p><b>could</b> = a suggestion, one option: <i>You <b>could</b> ask Ana.</i><br>
          <b>should / ought to</b> = the right thing to do: <i>You <b>ought to</b> inform HR.</i> (<i>ought to</i> mostly in positive sentences)<br>
          <b>had better ('d better)</b> = strong advice + a warning of a bad result: <i>You<b>'d better</b> save your work — the system is restarting.</i> · <i>We<b>'d better not</b> tell John.</i></p>
@@ -853,6 +854,7 @@ const TOPICS = [
       </ul>
 
       <h3>4. Deduction vs criticism — same shape, different meaning</h3>
+      <p class="hint">🕰️ All the "modal + have + participle" forms together (deduction, criticism, could have, needn't have, had to): see <b>Past modals</b>.</p>
       <p><i>He <b>must have</b> forgotten.</i> = I'm almost sure he forgot (deduction).<br>
          <i>He <b>should have</b> remembered.</i> = it was his duty, and he didn't (criticism) — see the <b>Modals</b> topic.</p>
 
@@ -865,6 +867,125 @@ const TOPICS = [
       <p><i>I'm sure he forgot about the meeting. (MUST)</i> → He <b>must have forgotten</b> about the meeting.</p>
       <p><i>It's impossible that she read my email — she's on a plane. (CAN'T)</i> → She <b>can't have read</b> my email.</p>
       <p><i>Perhaps they missed the train. (MIGHT)</i> → They <b>might have missed</b> the train.</p>
+    `
+  },
+  {
+    id: "past-modals",
+    emoji: "🕰️",
+    title: "Past modals: modal + have + participle (must have, should have, could have…)",
+    html: `
+      <p class="hint">📎 Academy class (2026-12-17): modal verbs + perfect infinitive, plus <i>have to</i> and <i>ought to</i>. This topic puts together all the "modal + have + participle" forms, which are split between 🧭 Modals and 🕵️ Modals of deduction. A Part 4 favourite.</p>
+
+      <div class="inshort"><h3>In short</h3>
+        <p>Modal + <b>have</b> + participle talks about the <b>past</b>. It answers two different questions: <b>"¿qué pasó?"</b> (I'm guessing) or <b>"¿qué debería/podría haber pasado?"</b> (it didn't happen).</p>
+        <ol>
+          <li>Guessing: <i>must have</i> (seguro que sí) · <i>can't have</i> (seguro que no) · <i>may / might / could have</i> (puede que).</li>
+          <li>What didn't happen: <i>should have</i> (debería haber) · <i>could have</i> (podría haber) · <i>needn't have</i> (no hacía falta, pero lo hice).</li>
+          <li>⚠️ <i>must have</i> is <b>never</b> obligation. Past obligation = <b>had to</b>.</li>
+        </ol>
+      </div>
+
+      <h3>Step 1. The form: modal + have + participle (perfect infinitive)</h3>
+      <table>
+        <thead><tr><th></th><th>Form</th><th>Example</th></tr></thead>
+        <tbody>
+          <tr><td>Positive</td><td>modal + <b>have</b> + participle (3rd column)</td><td><i>She must <b>have left</b>.</i></td></tr>
+          <tr><td>Negative</td><td>modal + <b>not</b> + have + participle</td><td><i>He can't <b>have seen</b> it.</i> · <i>We shouldn't <b>have sent</b> it.</i></td></tr>
+          <tr><td>Question</td><td>modal + subject + have + participle</td><td><i>Could they <b>have missed</b> the train?</i></td></tr>
+        </tbody>
+      </table>
+      <p><b>have</b> never changes: ✗ <i>must has left</i>, ✗ <i>should had sent</i>, ✗ <i>must left</i> (without have).</p>
+      <p>⚠️ In speech, <i>should have</i> sounds like "should've" /ʃʊdəv/. Natives often write ✗ <i>should <b>of</b></i> by mistake. In the exam it's always <b>have</b>.</p>
+
+      <h3>Step 2. Two questions, two families</h3>
+      <table>
+        <thead><tr><th>The question</th><th>The modals</th><th>Spanish</th></tr></thead>
+        <tbody>
+          <tr><td>🕵️ <b>What happened?</b> I didn't see it, so I'm guessing from evidence.</td><td><i>must / can't / couldn't / may / might / could have</i></td><td>debe de haber, no puede haber, puede que haya</td></tr>
+          <tr><td>🔙 <b>What should or could have happened?</b> (and it didn't)</td><td><i>should / ought to / could / needn't / would have</i></td><td>debería haber, podría haber, no hacía falta, habría</td></tr>
+        </tbody>
+      </table>
+      <p>The form is the same; <b>the context tells you which family it is</b>.</p>
+
+      <h3>Step 3. Family 1: guessing about the past (deduction)</h3>
+      <p><i>No sé dónde está Ana. Su portátil no está.</i></p>
+      <ul>
+        <li>🟢 Seguro que sí: <i>She <b>must have gone</b> home.</i> (debe de haberse ido)</li>
+        <li>🟡 Puede que sí: <i>She <b>may / might / could have gone</b> to lunch.</i> (puede que haya ido)</li>
+        <li>🟡 Puede que no: <i>She <b>may not / might not have seen</b> my message.</i></li>
+        <li>🔴 Seguro que no: <i>She <b>can't / couldn't have left</b>: her coat is here.</i> (no puede haberse ido)</li>
+      </ul>
+      <p><b>Two traps:</b></p>
+      <ol>
+        <li>The opposite of <i>must have</i> is <b>can't have</b>, not ✗ <i>mustn't have</i>.</li>
+        <li><b>can</b> only works here in the <b>negative</b>: ✓ <i>can't have</i>, ✗ <i>She can have gone</i>. For "puede que" use <i>may / might / could have</i>. And <i>couldn't have</i> = 🔴 seguro que no (✗ for "puede que no": use <i>might not</i>).</li>
+      </ol>
+      <p>⚠️ Spanish guesses with the future perfect: "<i>Se <b>habrá ido</b> a casa</i>" → <i>She <b>must have gone</b> home</i> (✗ <i>She will have gone</i>).</p>
+
+      <h3>Step 4. Family 2: what didn't happen (criticism, regret, missed chances)</h3>
+      <table>
+        <thead><tr><th>English</th><th>Spanish</th><th>What really happened</th><th>Example</th></tr></thead>
+        <tbody>
+          <tr><td><b>should have / ought to have</b></td><td>debería haber</td><td>you didn't (criticism, regret)</td><td><i>We <b>should have tested</b> it.</i></td></tr>
+          <tr><td><b>shouldn't have</b></td><td>no debería haber</td><td>you did</td><td><i>I <b>shouldn't have sent</b> that email.</i></td></tr>
+          <tr><td><b>could have</b></td><td>podría haber</td><td>it was possible, but it didn't happen</td><td><i>I <b>could have finished</b> earlier, but I helped Tom.</i></td></tr>
+          <tr><td><b>needn't have</b></td><td>no hacía falta (y lo hice)</td><td>you did it, unnecessarily</td><td><i>You <b>needn't have bought</b> a cable: I had one.</i></td></tr>
+          <tr><td><b>would have</b></td><td>habría</td><td>imaginary past (3rd conditional)</td><td><i>If we'd tested it, we <b>would have found</b> the bug.</i></td></tr>
+        </tbody>
+      </table>
+      <p><b>ought to = should.</b> Same meaning, more formal and less common: <i>You <b>ought to have told</b> me</i> = <i>You should have told me</i>. Negative: <i>ought not to have</i>.</p>
+      <p>⚠️ <b>needn't have</b> vs <b>didn't need to</b>:</p>
+      <ul>
+        <li><i>I <b>needn't have taken</b> a taxi.</i> → I took one, and it wasn't necessary.</li>
+        <li><i>I <b>didn't need to take</b> a taxi.</i> → It wasn't necessary (usually I didn't take one).</li>
+      </ul>
+
+      <h3>Step 5. And obligation in the past? had to</h3>
+      <p><i>must</i> means obligation only in the <b>present</b>: <i>You <b>must</b> sign in</i>. In the past, <b>must have</b> changes meaning and becomes a deduction:</p>
+      <ul>
+        <li><i>Ayer <b>tuve que</b> trabajar hasta las diez.</i> → <i>Yesterday I <b>had to work</b> until ten.</i> ✅</li>
+        <li><i>He <b>must have worked</b> until ten.</i> → "<b>Debe de haber</b> trabajado hasta las diez" (I'm guessing). ≠ obligation.</li>
+      </ul>
+      <p><b>have to</b> isn't a true modal: it changes tense like a normal verb (<i>have to → had to → will have to</i>) and uses <i>do</i> (<i>Did you have to…?</i>). <i>don't have to</i> = no hace falta ≠ <i>mustn't</i> = está prohibido (see 🧭 Modals).</p>
+
+      <h3>Summary in three lines</h3>
+      <ol>
+        <li>Form: modal + <b>have</b> + participle, always <i>have</i>.</li>
+        <li>Guessing: <i>must have</i> 🟢 / <i>may, might, could have</i> 🟡 / <i>can't, couldn't have</i> 🔴.</li>
+        <li>What didn't happen: <i>should have</i>, <i>could have</i>, <i>needn't have</i>. Past obligation: <b>had to</b>, never <i>must have</i>.</li>
+      </ol>
+
+      <h3>Extra details (once the above is clear)</h3>
+      <ul>
+        <li><b>should have = expectation:</b> <i>The parcel left on Monday, so it <b>should have arrived</b> by now.</i> (lo normal es que ya haya llegado). It's a reasonable expectation, weaker than <i>must have</i>.</li>
+        <li><b>could have / might have = reproach:</b> <i>You <b>could have told</b> me!</i> · <i>You <b>might have warned</b> me!</i> (¡podrías haberme avisado!).</li>
+        <li><b>could / might have = it nearly happened:</b> <i>Be careful! You <b>could have broken</b> the screen.</i> For this unreal meaning, use <i>could</i> or <i>might</i>, not <i>may</i>.</li>
+        <li><b>shall</b> isn't used with <i>have</i> + participle in this sense. Today it's for offers and suggestions: <i>Shall I help you? Shall we start?</i></li>
+        <li><b>was supposed to</b> = it was planned, but didn't happen: <i>The release <b>was supposed to</b> go out yesterday.</i> Close to <i>should have</i>.</li>
+      </ul>
+
+      <h3>Reference table</h3>
+      <table>
+        <thead><tr><th>Form</th><th>Meaning</th><th>Spanish</th></tr></thead>
+        <tbody>
+          <tr><td><b>must have</b> done</td><td>I'm sure it happened</td><td>debe de haber / seguro que</td></tr>
+          <tr><td><b>can't / couldn't have</b> done</td><td>I'm sure it didn't happen</td><td>no puede haber</td></tr>
+          <tr><td><b>may / might / could have</b> done</td><td>maybe it happened</td><td>puede que haya</td></tr>
+          <tr><td><b>may not / might not have</b> done</td><td>maybe it didn't happen</td><td>puede que no haya</td></tr>
+          <tr><td><b>should / ought to have</b> done</td><td>it was right, but it didn't happen</td><td>debería haber</td></tr>
+          <tr><td><b>shouldn't have</b> done</td><td>it was wrong, but it happened</td><td>no debería haber</td></tr>
+          <tr><td><b>could have</b> done</td><td>it was possible, but it didn't happen</td><td>podría haber</td></tr>
+          <tr><td><b>needn't have</b> done</td><td>it happened, but it wasn't necessary</td><td>no hacía falta (y lo hice)</td></tr>
+          <tr><td><b>would have</b> done</td><td>imaginary past result</td><td>habría</td></tr>
+          <tr><td><b>had to</b> do</td><td>past obligation</td><td>tuve que</td></tr>
+        </tbody>
+      </table>
+
+      <h3>Useful in Part 4 transformations</h3>
+      <p><i>I'm sure Laura sent the report. (MUST)</i> → Laura <b>must have sent</b> the report.</p>
+      <p><i>It wasn't necessary to print the slides, but I did. (NEEDN'T)</i> → I <b>needn't have printed</b> the slides.</p>
+      <p><i>It was wrong of you to share the password. (SHOULDN'T)</i> → You <b>shouldn't have shared</b> the password.</p>
+      <p><i>Perhaps the client didn't read our email. (MAY)</i> → The client <b>may not have read</b> our email.</p>
     `
   },
   {
